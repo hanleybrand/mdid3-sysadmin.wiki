@@ -13,7 +13,7 @@ edit  /etc/freetds.conf to add
 
 test with
 
-    tsql -S mdid2 -u dbusername -P dbpassword
+    tsql -S mdid2 -U dbusername -P dbpassword
 
 
 ### Step 2
