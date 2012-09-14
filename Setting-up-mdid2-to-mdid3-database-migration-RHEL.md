@@ -4,7 +4,7 @@
 These instructions were written for RHEL 5.5 systems, but will likely work on most systems that can install unixODBC and freetds. 
 
 ### Step 1
-edit  /etc/freetds.conf to add 
+edit  /etc/freetds.conf to add (on my system it was /etc/freetds.conf)
 
     [mdid2]
         host = mdid2.database.server.edu
