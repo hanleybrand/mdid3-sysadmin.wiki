@@ -56,9 +56,11 @@ finally test with
     >>> import pyodbc
     >>> cnxn = pyodbc.connect('DSN=FreeTDS_MDID2;UID=dbusername;PWD=dbpassword')
 
+No error likely means you're good to set up to run [mdid2migrate](https://sites.jmu.edu/mdidhelp/installation/upgrading-from-mdid2). 
+
 ### Step 5
 
-In your mdid.xml file on your mdid3 server you can use the following database configuration, using the CUSTOM servertype:
+In your [mdid.xml file on your mdid3 server](https://sites.jmu.edu/mdidhelp/installation/upgrading-from-mdid2) you can use the following database configuration, using the CUSTOM servertype:
 
         <database>
                 <servertype>CUSTOM</servertype>
