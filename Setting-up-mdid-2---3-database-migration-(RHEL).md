@@ -1,6 +1,8 @@
 > **NOTE:** These directions require freetds and unixODBC  
 > (e.g. sudo yum install unixODBC -y) 
 
+These instructions were written for RHEL 5.5 systems, but will likely work on most systems that can install unixODBC and freetds. 
+
 ### Step 1
 edit  /etc/freetds.conf to add 
 
