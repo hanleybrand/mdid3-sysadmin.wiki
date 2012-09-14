@@ -53,8 +53,8 @@ finally test with
     python26    
 > note, on redhat rhel 5 you need to install python26, because yum and other system tools rely on the system python (2.4 !$%$#!)
 
-import pyodbc
-cnxn = pyodbc.connect('DSN=FreeTDS_MDID2;UID=dbusername;PWD=dbpassword')
+    >>> import pyodbc
+    >>> cnxn = pyodbc.connect('DSN=FreeTDS_MDID2;UID=dbusername;PWD=dbpassword')
 
 ### Step 5
 
