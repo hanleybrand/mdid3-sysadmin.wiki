@@ -1,7 +1,7 @@
 > **NOTE:** These directions require freetds and unixODBC  
 > (e.g. sudo yum install unixODBC -y) 
 
-These instructions were written for RHEL 5.5 systems, but will likely work on most systems that can install unixODBC and freetds. 
+These instructions were written for RHEL 5.5 systems, but will likely work on most systems that can install unixODBC and freetds. Additionally, the mdid2 database being connected to is running on MSSQL. 
 
 ### Step 1
 edit  /etc/freetds.conf to add (on my system it was /etc/freetds.conf)
