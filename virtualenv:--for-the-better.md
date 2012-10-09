@@ -72,6 +72,45 @@ Add this to your ```.bash_profile``` to activate by typing ```mdid3```:
 
     alias mdid3='source /var/local/virt/mdid3-py26/bin/activate'
 
-## Getting back up to speed
+then type
 
- 
+    source ~/.bash_profile
+
+to activate your new command. 
+
+# WAIT! STOP! HOLD ON!
+
+Before you activate (just type ```deactivate``` if you already did) you want to get to your virtual env directory and make an install file for re-getting your python libraries:
+
+    pip freeze > mdid-dep.txt
+
+If you have an already working mdid3 server this will generate a file containing something like:
+
+```
+MySQL-python==1.2.3c1
+PIL==1.1.7
+Pygments==1.4
+Werkzeug==0.8.2
+distribute==0.6.28
+flickrapi==1.2
+pyodbc==3.0.3
+python-dateutil==2.0
+python-ldap==2.3.12
+python-memcached==1.43
+reportlab==2.5
+virtualenv==1.5.1
+wsgiref==0.1.2
+yolk==0.4.3
+```
+
+You can probably delete the ```virtualenv==1.5.1``` line, but otherwise this should be good. 
+
+Now activate 
+
+    source /var/local/virt/mdid3-py26/bin/activate
+
+or
+
+    mdid3
+
+(if you listened to my 
