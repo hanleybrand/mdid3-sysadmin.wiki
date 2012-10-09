@@ -55,7 +55,12 @@ Alternatively, you can do them all at once:
 ### If you're installing sql on the same server
     sudo yum install mysql-server -y  
 
+
 ### (interlude) Configure easy_install for use with Python26
+
+<div style="background-color:rgb(255, 228, 228); border: 1px solid #ccc; font-size: 13px; line-height: 19px; overflow: auto; padding: 6px 10px; border-radius: 3px;">
+**Note: some of the problems this section describes can also be circumvented by [using a virtual environment](virtualenv%3A--for-the-better) **
+</div>
 
 As of this writing, if you install python26 from the Chris Lea repo, the command line easy_install will execute easy_install for Python 2.4 instead of 2.6, which is useless because Python 2.6 can't see libraries installed for 2.4 unless you muck about with links, and I don't think that's the greatest idea, unless you're more comfortable with centos/unix/multiple python installs than I am, in which case I don't know if you are reading this anyway. 
 
@@ -86,6 +91,7 @@ Then
 or 
 
     easy26 python-ldap mysql-python pil python-dateutil flickrapi werkzeug reportlab
+
 
 
 ### (optional) Set up some aliases for command line ease
