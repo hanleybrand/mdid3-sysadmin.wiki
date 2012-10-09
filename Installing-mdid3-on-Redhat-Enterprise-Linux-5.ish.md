@@ -4,7 +4,7 @@ Redhat Enterprise 5 is about stability, which is great - except almost nothing u
 
 So 
 
-Assuming [EPEL](https://fedoraproject.org/wiki/EPEL) is not configured, enable it
+Assuming [EPEL](https://fedoraproject.org/wiki/EPEL) is not configured, enable it ([slightly deeper tutorial](http://linuxmoz.com/centos-epel-repo-install-tutorial/))
 
     sudo rpm -Uvh http://download.fedora.redhat.com/pub/epel/5/i386/epel-release-5-4.noarch.rpm
 
