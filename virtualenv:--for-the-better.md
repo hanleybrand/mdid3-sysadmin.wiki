@@ -1,0 +1,1 @@
+It's better (and frankly super easy) to use a virtual environment for a server's python stuff.
