@@ -80,9 +80,9 @@ to activate your new command.
 
 # WAIT! STOP! HOLD ON!
 
-Before you activate (just type ```deactivate``` if you already did) you want to get to your virtual env directory and make an install file for re-getting your python libraries:
+Before you activate (just type ```deactivate``` if you already did) you want to make an install file for re-getting your python libraries:
 
-    pip freeze > mdid-dep.txt
+    pip freeze > /var/local/virt/mdid3-py26/mdid-dep.txt
 
 If you have an already working mdid3 server this will generate a file containing something like:
 
@@ -113,4 +113,12 @@ or
 
     mdid3
 
-(if you listened to my 
+(if you listened to my advice about adding the alias to your bash shell)
+
+## Re-get your python libraries
+
+This is awesome =)
+
+1. ```pip install -r mdid-dep.txt```
+2. Sip coffee
+ 
