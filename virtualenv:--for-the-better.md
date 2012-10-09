@@ -1,6 +1,6 @@
 It's [better](http://stackoverflow.com/questions/9337149/is-virtualenv-recommended-for-django-production-server) (and frankly super [easy](http://code.google.com/p/modwsgi/wiki/VirtualEnvironments)) to use a virtual environment for your server's python stuff. For [hosting mdid3](https://github.com/hanleybrand/mdid3-sysadmin/), it carries at least these benefits:
 
-1.  Allows the mdid-application user to manage python without having to use sudo
+1.  Allows the mdid-application user (referred to as ```mdid```) to manage python without having to use sudo
 1.  Protects your mdid installation from a unwitting system wide upgrade to django 1.4 hosing your server
 1.  Removes the need to type python26 in front of everything (rhel 5)
 
@@ -43,10 +43,29 @@ which you can use to make sure you put all of your dependencies in your virtuale
 
     easy_install virtualenv
    
- **note-if setting up an rhel server, you need to install python26 & setuptools first ([walkthrough](http://bda.ath.cx/blog/2009/04/08/installing-python-26-in-centos-5-or-rhel5/)) and use easy_install with python26, i.e. 
+ **note-if setting up an rhel server, you need to install python26 & setuptools first ([walkthrough](http://bda.ath.cx/blog/2009/04/08/installing-python-26-in-centos-5-or-rhel5/)) and use easy_install with python26, i.e.**
 
-    sudo python26 /usr/lib/python2.6/site-packages/easy_install.py    
-**
+>     sudo python26 /usr/lib/python2.6/site-packages/easy_install.py virtualenv
+
 
 ## Create a virtualenv for mdid3
 
+Once installed, make a directory for storing your virtualenv - if you've installed mdid to /var/local/mdid consider putting your virtualenv in /var/local/virt to keep things close, but remember to chown/chgrp the directory so the user ```mdid``` can use it
+
+```
+sudo mkdir /var/local/virt
+sudo chown mdid:staff virt
+virtualenv-2.6 -v --no-site-packages virt/mdid3 
+```
+
+Ok, so now all you have to do is switch to the virtualenv:
+
+    source /var/local/virt/mdid3/bin/activate
+
+and your terminal prompt should go from ```$``` to this: ```(mdid3)$```  (if your prompt is just ```$```)
+
+To switch back to your default system python, just type ```deactivate``` and you'll be back to normal. 
+
+## Getting back up to speed
+
+ 
