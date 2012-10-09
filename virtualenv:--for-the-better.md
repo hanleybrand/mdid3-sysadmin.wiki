@@ -43,4 +43,10 @@ which you can use to make sure you put all of your dependencies in your virtuale
 
     easy_install virtualenv
    
- **note-if setting up an rhel server, you need to install python26 & setuptools first ([walkthrough](http://bda.ath.cx/blog/2009/04/08/installing-python-26-in-centos-5-or-rhel5/))**
+ **note-if setting up an rhel server, you need to install python26 & setuptools first ([walkthrough](http://bda.ath.cx/blog/2009/04/08/installing-python-26-in-centos-5-or-rhel5/)) and use easy_install with python26, i.e. 
+
+    sudo python26 /usr/lib/python2.6/site-packages/easy_install.py    
+**
+
+## Create a virtualenv for mdid3
+
