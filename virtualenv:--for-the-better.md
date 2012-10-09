@@ -66,6 +66,12 @@ and your terminal prompt should go from ```$``` to this: ```(mdid3)$```  (if you
 
 To switch back to your default system python, just type ```deactivate``` and you'll be back to normal. 
 
+### bash tip
+
+Add this to your ```.bash_profile``` to activate by typing ```mdid3```:
+
+    alias mdid3='source /var/local/virt/mdid3-py26/bin/activate'
+
 ## Getting back up to speed
 
  
