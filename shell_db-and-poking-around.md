@@ -47,17 +47,21 @@ Then, you can begin calling methods on that - if you click the Record link, you'
 > ```<FieldValue: CountryNoneNone=Greece>, <FieldValue: SiteNoneNone=Crete.>, ```
 > ```<FieldValue: Copyright PermissionNoneNone=YES>, <FieldValue: CopyrightNoneNone=Maurie McInnis, 04/01/99.>]```
 
+### Getting the id /pk of an object
+
 For some other objects, you need to pass a record in, and for that you might need to pass the primary key or Record.id to select the specific record (the Record.id is the internal django pk (primary key), and has nothing to do with data you import (e.g. it wouldn't be the record's ID field)
 
     >>> rec.pk  
 
 or 
 
-    >>> rec.pk  
+    >>> rec.id  
 
 > 4L
 
-#  getting the rec.pk or rec.id is needed for getting the path to the image file, or information about it:
+## Media files, and their records
+
+Getting the rec.pk or rec.id is needed for getting the path to the image file, or information about it:
 
 >>> m = Media.objects.get(pk=rec.id)
 >>> m
