@@ -1,0 +1,45 @@
+This page isn't well explained - but it shows what information can be gleaned using the shell_plus command on your mdid3 server. 
+
+
+    $ python manage.py shell_plus
+
+    >>> Record.objects.all()
+> [<Record: r-1416356>, <Record: r-2384062>, <Record: r-9164565>, <Record: r-2439076>, <Record: r-5817437>, <Record: r-7123435>, <Record: r-9935313>, <Record: r-2921325>, <Record: r-1319993>, <Record: r-4109358>, <Record: r-9938959>, <Record: r-4575035>, <Record: r-5908705>, <Record: r-5846490>, <Record: r-3797232>, <Record: r-6854016>, <Record: r-3484099>, <Record: r-7268477>, <Record: r-4795782>, <Record: r-7127890>, '...(remaining elements truncated)...']
+
+    >>> rec = Record.objects.get(name='r-2439076')
+	
+[this just makes the object - no output]
+
+    >>> rec.get_absolute_url()
+	
+> '/data/record/4/r-2439076/'
+
+    >>> rec.get_thumbnail_url()
+	
+> '/media/thumb/4/r-2439076/'
+
+    >>> rec.get_image_url()
+
+> '/media/get/4/r-2439076/'
+
+    >>> rec.get_fieldvalues()
+
+> [<FieldValue: IDNoneNone=A00015>, <FieldValue: TitleNoneNone=Fresco restoration, Knossos, Crete, Greece.>, <FieldValue: CreatorNoneNone=Unknown.>, <FieldValue: Creation YearNoneNone=ca. 1700-1300 BCE.>, <FieldValue: MediumNoneNone=Architecture.>, <FieldValue: CultureNoneNone=Indonesian: Java>, <FieldValue: PeriodNoneNone=Ancient: 3000 BCE to 4th c. CE.>, <FieldValue: StyleNoneNone=Minoan>, <FieldValue: CountryNoneNone=Greece>, <FieldValue: SiteNoneNone=Crete.>, <FieldValue: Copyright PermissionNoneNone=YES>, <FieldValue: CopyrightNoneNone=Maurie McInnis, 04/01/99.>]
+
+    >>> rec.pk  # this is the absolute id of the record, internal to django, rec.id will output the same thing
+
+> 4L
+
+#  getting the rec.pk or rec.id is needed for getting the path to the image file, or information about it:
+
+>>> m = Media.objects.get(pk=rec.id)
+>>> m
+<Media: full/_img__1_12104.jpg>
+>>> m.storage
+<Storage: personal-images>
+
+>>> m.get_absolute_url()
+'/media/get/12006/r-7510287/4/m-1104578/'
+
+>>> m.get_absolute_file_path()
+u'/var/local/mdid-storage/personal/full/_img__1_12104.jpg'
