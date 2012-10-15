@@ -1,7 +1,14 @@
 This page isn't well explained - but it shows what information can be gleaned using the shell_plus command on your mdid3 server. 
 
+## Starting a session
+
+On the command line in the $ROOIBOS directory:
 
     $ python manage.py shell_plus
+
+This will start a python interactive shell with many of the mdid3 specific libraries loaded. 
+
+## Checking out records
 
     >>> Record.objects.all()
 
