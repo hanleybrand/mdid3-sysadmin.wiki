@@ -16,6 +16,7 @@ This page isn't well explained - but it shows what information can be gleaned us
     >>> rec = Record.objects.get(name='r-2439076')      # this just makes an object - no output
 
     >>> rec.get_absolute_url()
+
 	
 >``` 
 '/data/record/4/r-2439076/'
