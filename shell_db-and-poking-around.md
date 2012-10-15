@@ -24,7 +24,11 @@ First, create a variable that holds a single [Record](https://github.com/cit-jmu
 
     >>> rec = Record.objects.get(name='r-2439076')      
 
-Then, you can begin calling methods on that - if you click the Record link, you'll see from the code what can be gotten from a Record object - the attributes can be gotten via ```rec.attribute``` and methods can be called like ```rec.method()```: 
+Then, you can begin calling methods on that - here's a quick summary of the Record object from [rooibos/data/models.py](https://github.com/cit-jmu/rooibos/blob/experimental/rooibos/data/models.py):
+
+<script src="https://gist.github.com/3892866.js"> </script>
+
+If you check the source of an object, you can see from the code what can be gotten from it.  In the case of the rooibos Record object created by ```rec = Record.objects.get(name='r-2439076')``` above, the attributes can be gotten via ```rec.attribute``` and methods can be called like ```rec.method()```: 
 
     >>> rec.get_absolute_url()
 
