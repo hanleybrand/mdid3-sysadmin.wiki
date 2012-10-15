@@ -36,15 +36,6 @@ class Record(models.Model):
     manager = models.CharField(max_length=50, null=True, blank=True)
     next_update = models.DateTimeField(null=True, blank=True)
     owner = models.ForeignKey(User, null=True, blank=True)
-
-# select methods (see actual source for code)
-
-r = Record.objects.get(name='record.name')
-
-r.get_absolute_url()
-r.get_thumbnail_url()
-r.get_image_url()
-r.get_fieldvalues()
 ```
 
 
