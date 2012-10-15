@@ -19,8 +19,6 @@ This will start a python interactive shell with many of the mdid3 specific libra
 <Record: r-6854016>, <Record: r-3484099>, <Record: r-7268477>, <Record: r-4795782>, <Record: r-7127890>, '...
 (remaining elements truncated)...']
 
-
-
 First, create a variable that holds a single [Record](https://github.com/cit-jmu/rooibos/blob/6e3b630832d610397ff561f2dfc6c394d12400e5/rooibos/data/models.py#L99) object (if done correctly, no output will be produced):
 
     >>> rec = Record.objects.get(name='r-2439076')      
