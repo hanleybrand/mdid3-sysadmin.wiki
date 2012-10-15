@@ -4,7 +4,11 @@
 
 ### PDF support:
 
-    gfx
+    easy_install gfx
+
+or
+
+    pip install gfx
 
 
 # Linux 
