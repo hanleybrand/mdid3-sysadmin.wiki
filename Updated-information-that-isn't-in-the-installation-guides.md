@@ -13,7 +13,7 @@ or
 
 # Linux 
 
-## Install and declare ffmpeg for audio video support
+## FFMPEG_EXECUTABLE for audio video support
 
 mdid3 uses [ffmpeg](http://ffmpeg.org) for audio & video media. 
 
