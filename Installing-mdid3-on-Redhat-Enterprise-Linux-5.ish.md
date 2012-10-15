@@ -57,6 +57,7 @@ Alternatively, you can do them all at once:
     python-memcached mod_wsgi gcc-c++ pyodbc 
 
 ### If you're installing sql on the same server
+
     sudo yum install mysql-server -y  
 
 
@@ -68,7 +69,7 @@ Alternatively, you can do them all at once:
 
 As of this writing, if you install python26 from the Chris Lea repo, the command line easy_install will execute easy_install for Python 2.4 instead of 2.6, which is useless because Python 2.6 can't see libraries installed for 2.4 unless you muck about with links, and I don't think that's the greatest idea, unless you're more comfortable with centos/unix/multiple python installs than I am, in which case I don't know if you are reading this anyway. 
 
-After installing python26-setuptools (see above), you can execute easy_install for python26 lie this:
+After installing python26-setuptools (see above), you can execute easy_install for python26 like this:
 
     sudo python26 /usr/lib/python2.6/site-packages/easy_install.py [package-name]
 
