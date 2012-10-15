@@ -23,7 +23,7 @@ First, create a variable that holds a single [Record](https://github.com/cit-jmu
 
     >>> rec = Record.objects.get(name='r-2439076')      
 
-Then, you can begin calling methods on that - here's a quick summary of the Record object from [rooibos/data/models.py](https://github.com/cit-jmu/rooibos/blob/experimental/rooibos/data/models.py):
+Then, you can begin calling methods on that - here's the base Record object minus all of the methods (see  [rooibos/data/models.py](https://github.com/cit-jmu/rooibos/blob/experimental/rooibos/data/models.py) for those) :
 
 
 ```python
