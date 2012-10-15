@@ -26,9 +26,29 @@ First, create a variable that holds a single [Record](https://github.com/cit-jmu
 
 Then, you can begin calling methods on that - here's a quick summary of the Record object from [rooibos/data/models.py](https://github.com/cit-jmu/rooibos/blob/experimental/rooibos/data/models.py):
 
-<script src="https://gist.github.com/3892866.js"> </script>
+```
+class Record(models.Model):
+    created = models.DateTimeField(auto_now_add=True)
+    modified = models.DateTimeField(auto_now=True)
+    name = models.SlugField(max_length=50, unique=True)
+    parent = models.ForeignKey('self', null=True, blank=True)
+    source = models.CharField(max_length=1024, null=True, blank=True)
+    manager = models.CharField(max_length=50, null=True, blank=True)
+    next_update = models.DateTimeField(null=True, blank=True)
+    owner = models.ForeignKey(User, null=True, blank=True)
 
-If you check the source of an object, you can see from the code what can be gotten from it.  In the case of the rooibos Record object created by ```rec = Record.objects.get(name='r-2439076')``` above, the attributes can be gotten via ```rec.attribute``` and methods can be called like ```rec.method()```: 
+# select methods (see actual source for code)
+
+r = Record.objects.get(name='record.name')
+
+r.get_absolute_url()
+r.get_thumbnail_url()
+r.get_image_url()
+r.get_fieldvalues()
+```
+
+
+If you check the source of an object, you can see from the code what can be gotten from it.  In the case of the rooibos Record object created by `rec = Record.objects.get(name='r-2439076')` above, the attributes can be gotten via `rec.attribute` and methods can be called like `rec.method()`: 
 
     >>> rec.get_absolute_url()
 
