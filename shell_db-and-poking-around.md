@@ -26,6 +26,7 @@ First, create a variable that holds a single [Record](https://github.com/cit-jmu
 
 Then, you can begin calling methods on that - here's a quick summary of the Record object from [rooibos/data/models.py](https://github.com/cit-jmu/rooibos/blob/experimental/rooibos/data/models.py):
 
+
 ```
 class Record(models.Model):
     created = models.DateTimeField(auto_now_add=True)
