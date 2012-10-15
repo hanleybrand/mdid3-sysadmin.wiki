@@ -15,7 +15,7 @@ or
 
 ## Install and declare ffmpeg for audio video support
 
-mdid3 uses ffmpeg for 
+mdid3 uses [ffmpeg](http://ffmpeg.org) for audio & video media. 
 
 The setting in [settings.py](https://github.com/cit-jmu/rooibos/blob/experimental/rooibos/settings.py) is: 
 
