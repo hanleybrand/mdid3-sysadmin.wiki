@@ -63,11 +63,15 @@ or
 
 Getting the rec.pk or rec.id is needed for getting the path to the image file, or information about it:
 
->>> m = Media.objects.get(pk=rec.id)
->>> m
-<Media: full/_img__1_12104.jpg>
->>> m.storage
-<Storage: personal-images>
+    >>> m = Media.objects.get(pk=rec.id)
+
+    >>> m
+
+> ```<Media: full/_img__1_12104.jpg>```
+
+    >>> m.storage
+
+> ```<Storage: personal-images>```
 
 >>> m.get_absolute_url()
 '/media/get/12006/r-7510287/4/m-1104578/'
