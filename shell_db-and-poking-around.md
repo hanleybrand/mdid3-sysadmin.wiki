@@ -20,11 +20,11 @@ This will start a python interactive shell with many of the mdid3 specific libra
 (remaining elements truncated)...']
 ```
 
-First, create a variable that holds a single [Record](https://github.com/cit-jmu/rooibos/blob/experimental/rooibos/data/models.py#L99) object (if done correctly, no output will be produced):
+First, create a variable that holds a single [Record](https://github.com/cit-jmu/rooibos/blob/6e3b630832d610397ff561f2dfc6c394d12400e5/rooibos/data/models.py#L99) object (if done correctly, no output will be produced):
 
     >>> rec = Record.objects.get(name='r-2439076')      
 
-Then, you can begin calling methods on that 
+Then, you can begin calling methods on that - if you click the Record link, you'll see from the code what can be gotten from a Record object - the attributes can be gotten via ```rec.attribute``` and methods can be called like ```rec.method()```: 
     >>> rec.get_absolute_url()
 
 > '/data/record/4/r-2439076/'
