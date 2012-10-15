@@ -23,7 +23,7 @@ The setting in [settings.py](https://github.com/cit-jmu/rooibos/blob/experimenta
 
 which won't work on linux installations, naturally.  
 
-Linux admins should install ffmpeg if it isn't installed and add the correct path (`which ffmpeg`) to settings_local.py, for example on RHEL/Centos:
+Linux admins should install ffmpeg if it isn't installed and add the correct path (get with `which ffmpeg`) to settings_local.py, for example on RHEL/Centos:
 
     FFMPEG_EXECUTABLE = '/usr/local/bin/ffmpeg'
 
