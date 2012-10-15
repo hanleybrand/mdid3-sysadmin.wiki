@@ -73,8 +73,10 @@ Getting the rec.pk or rec.id is needed for getting the path to the image file, o
 
 > ```<Storage: personal-images>```
 
->>> m.get_absolute_url()
-'/media/get/12006/r-7510287/4/m-1104578/'
+    >>> m.get_absolute_url()
 
->>> m.get_absolute_file_path()
-u'/var/local/mdid-storage/personal/full/_img__1_12104.jpg'
+> '/media/get/12006/r-7510287/4/m-1104578/'
+
+    >>> m.get_absolute_file_path()
+
+> u'/var/local/mdid-storage/personal/full/_img__1_12104.jpg'
