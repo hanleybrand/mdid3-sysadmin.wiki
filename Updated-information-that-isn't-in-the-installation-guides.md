@@ -1,6 +1,8 @@
 # All OS
 
-Extra python packages to install:
+## Extra python packages to install:
+
+### PDF support:
 
     gfx
 
