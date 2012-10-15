@@ -1,5 +1,7 @@
 [[_TOC_]]
 
+# Getting started
+
 ## Get your repos in order
 
 Redhat Enterprise 5 is about stability, which is great - except almost nothing used by MDID was in the "stability" camp when RHEL 5 was solidified. A basic RHEL 5 server setup will be working against ease of installation the whole way through, but it ends up not being as bad as all that. The main point of pain is that most of the packages needed for MDID3 are either a) not available in the official red hat repos, b) are the wrong ones, or c) they are not named exactly the same as in the Debian family (which includes Ubuntu). 
