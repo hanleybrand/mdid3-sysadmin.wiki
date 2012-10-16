@@ -1,3 +1,6 @@
+# PAGE INCOMPLETE
+To do: Most of it
+
 ##Turn on the LAMP
 We're making a LAMP (Linux Apache MySQL Python in this case) vm image to test/develop MDID3. Ok, let's got from a no-frills Ubuntu 10.04 Server 64 vmware install - first:
 
