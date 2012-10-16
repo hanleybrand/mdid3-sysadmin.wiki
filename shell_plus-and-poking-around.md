@@ -76,9 +76,10 @@ or
 
 ## Media files, and their records
 
-Getting the rec.pk or rec.id is needed for getting the path to the image file, or information about it:
+You can get media objects based on the record they're associated with:
 
-    >>> m = Media.objects.get(pk=rec.id)
+    >>> rec = Record.objects.get(name='r-2439076')  
+    >>> m = Media.objects.get(record=rec)
 
     >>> m
 
