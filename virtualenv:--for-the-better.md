@@ -121,4 +121,5 @@ This is awesome =)
 
 1. ```pip install -r mdid-dep.txt```
 2. Sip coffee
+3. (optional, not your choice) Curse when you realize it didn't work **exactly**.
  
