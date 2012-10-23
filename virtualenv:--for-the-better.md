@@ -133,5 +133,18 @@ See http://code.google.com/p/modwsgi/wiki/VirtualEnvironments for more informati
 
 ### httpd.conf
 ```
-WSGIPythonHome /usr/local/pythonenv/BASELINE
+WSGIPythonHome /var/local/virt/mdid3-py26/
+
+```
+
+### httpd.conf
+```
+WSGIPythonHome /var/local/virt/mdid3-py26/
+WSGIPythonPath /var/local/virt/mdid3-py26/lib/python2.6/site-packages
+```
+
+### rooibos.wsgi
+
+
+
  
