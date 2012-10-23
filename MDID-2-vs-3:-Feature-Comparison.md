@@ -95,7 +95,7 @@
 </tbody>
 </table>
 
-<hr width="50%" />
+<hr width="50%" align="center" />
 
 
 <table width="100%" border="0" align="center" cellpadding="6" cellspacing="0" id="compTable">
@@ -154,7 +154,7 @@ Features for Curators
 </tbody>
 </table>
 
-<hr width="50%" />
+<hr width="50%" align="center" />
 
 <table width="100%" border="0" align="center" cellpadding="6" cellspacing="0" id="compTable">
 <caption>
