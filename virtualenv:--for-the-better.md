@@ -3,6 +3,7 @@ It's [better](http://stackoverflow.com/questions/9337149/is-virtualenv-recommend
 1.  Allows the mdid-application user (referred to as ```mdid```) to manage python without having to use sudo
 1.  Protects your mdid installation from a unwitting system wide upgrade to django 1.4 hosing your server
 1.  Removes the need to type python26 in front of everything (rhel 5)
+1.  If needed, you can make multiple virtualenvs to be able to test some change
 
 Here's how to set it up - this can be done whether you've already setup or not
 
@@ -122,4 +123,15 @@ This is awesome =)
 1. ```pip install -r mdid-dep.txt```
 2. Sip coffee
 3. (optional, not your choice) Curse when you realize it didn't work **exactly**.
+
+
+## Reconfigure your apache.conf & wsgi script to use the virtual env
+
+You'll need to add something like this to your wsgi script and then restart your webserver (safety note: a typo or wrong path will result in downtime)
+
+See http://code.google.com/p/modwsgi/wiki/VirtualEnvironments for more information.
+
+### httpd.conf
+```
+WSGIPythonHome /usr/local/pythonenv/BASELINE
  
