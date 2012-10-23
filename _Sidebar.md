@@ -1,21 +1,15 @@
-<a href="https://github.com/hanleybrand/mdid3-sysadmin/wiki">All Pages</a>
+<a href="https://github.com/hanleybrand/mdid3-sysadmin/wiki">All Pages</a>, even incomplete ones.
 
 <ul>
 
-      <strong>Install Guides</strong>
+      <h2>Install Guides</h2>
 
   
     <li>
       <strong>Make sure you read this: </strong><br><a href="/hanleybrand/mdid3-sysadmin/wiki/Updated-information-that-isn't-in-the-installation-guides">Updated information that isn't in the installation guides</a>
     </li>
     <li>
-      <a href="/hanleybrand/mdid3-sysadmin/wiki/install-on-Ubuntu-10.04-server-with-virtualenv,-pip,-etc.-for-mdid3-(incomplete)">install on Ubuntu 10.04 server with virtualenv, pip, etc. for mdid3 (incomplete)</a>
-    </li>
-    <li>
    <a href="/hanleybrand/mdid3-sysadmin/wiki/install-on-Ubuntu-Lucid-Lynx-(10.04)-(mostly-complete,-needs-testing)">install on Ubuntu Lucid Lynx (10.04) (mostly complete, needs testing)</a>
-    </li>
-    <li>
-      <strong><a href="/hanleybrand/mdid3-sysadmin/wiki/Using-sh-installer-(Ubuntu)">Using sh installer (Ubuntu)</a></strong>
     </li>
     <li>
       <strong><a href="/hanleybrand/mdid3-sysadmin/wiki/Installing-mdid3-on-Redhat-Enterprise-Linux-5.ish">Installing mdid3 on Redhat Enterprise Linux 5.ish</a></strong>
@@ -25,7 +19,7 @@
     </li>
 <hr>
 
-      <strong>Running MDID3</strong>
+      <h2>Running MDID3</h2>
 
     <li>
       <a href="/hanleybrand/mdid3-sysadmin/wiki/Collections,-storage-and-importing-media-and-metadata">Collections, storage and importing media and metadata</a>
@@ -40,16 +34,15 @@
        <a href="/hanleybrand/mdid3-sysadmin/wiki/MDID-2-vs-3:-Feature-Comparison">MDID 2 vs 3: Feature Comparison</a>
     </li>
 
-    <li>
-     <a href="/hanleybrand/mdid3-sysadmin/wiki/Scintillating-SQL-Sentences">Scintillating SQL Sentences</a>
-    </li>
-
 <hr>
   
-      <strong>Related Info</strong>
+      <h2>Related Info</h2>
   
     <li>
       <a href="/hanleybrand/mdid3-sysadmin/wiki/General-Resources-&amp;-Useful-Sites">General Resources &amp; Useful Sites</a>
+    </li>
+    <li>
+     <a href="/hanleybrand/mdid3-sysadmin/wiki/Scintillating-SQL-Sentences">Scintillating SQL Sentences</a>
     </li>
     <li>
       <strong><a href="/hanleybrand/mdid3-sysadmin/wiki/Useful-ubuntu-utterances">Useful ubuntu utterances</a></strong>
