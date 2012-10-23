@@ -1,14 +1,8 @@
 
-<style type="text/css">
-#compTable td {padding:2px;border:1px solid  #333333;border-collapse:collapse;}
-.compTableh {width:40px;}
-.compTable0 {width:40px;}
-.compTable1 {width:40px;}
-</style>
 
 # MDID 2 vs 3: Feature Comparison
 
-<table width="70%" border="0" align="center" cellpadding="6" cellspacing="0" id="compTable">
+<table width="100%" border="0" align="center" cellpadding="6" cellspacing="0" id="compTable">
 <caption>Features for Users</caption>
 <colgroup>
 <col class="compTableh" />
