@@ -1,5 +1,4 @@
 
-
 <a href="https://github.com/hanleybrand/mdid3-sysadmin/wiki">All Pages</a>
 
 <ul>
@@ -8,8 +7,9 @@
     </li>
   
     <li>
-      <strong>Make sure you read this: </strong><a href="/hanleybrand/mdid3-sysadmin/wiki/Updated-information-that-isn't-in-the-installation-guides">Updated information that isn't in the installation guides</a>
+      <strong>Make sure you read this: </strong><br><a href="/hanleybrand/mdid3-sysadmin/wiki/Updated-information-that-isn't-in-the-installation-guides">Updated information that isn't in the installation guides</a>
     </li>
+    <li>
       <a href="/hanleybrand/mdid3-sysadmin/wiki/install-on-Ubuntu-10.04-server-with-virtualenv,-pip,-etc.-for-mdid3-(incomplete)">install on Ubuntu 10.04 server with virtualenv, pip, etc. for mdid3 (incomplete)</a>
     </li>
     <li>
