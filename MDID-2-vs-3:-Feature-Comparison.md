@@ -1,4 +1,3 @@
-
 # MDID 2 vs 3: Feature Comparison
 
 <table width="100%" border="0" align="center" cellpadding="6" cellspacing="0" id="compTable">
