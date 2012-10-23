@@ -1,5 +1,3 @@
-[[_TOC_]]
-
 # Getting started
 
 ## Get your repos in order
