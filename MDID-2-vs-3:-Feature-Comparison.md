@@ -1,5 +1,4 @@
 
-
 # MDID 2 vs 3: Feature Comparison
 
 <table width="100%" border="0" align="center" cellpadding="6" cellspacing="0" id="compTable">
@@ -100,7 +99,7 @@
 <hr width="50%" />
 
 
-<table width="70%" border="0" align="center" cellpadding="6" cellspacing="0" id="compTable">
+<table width="100%" border="0" align="center" cellpadding="6" cellspacing="0" id="compTable">
 <caption>
 Features for Curators
 </caption>
@@ -158,7 +157,7 @@ Features for Curators
 
 <hr width="50%" />
 
-<table width="70%" border="0" align="center" cellpadding="6" cellspacing="0" id="compTable">
+<table width="100%" border="0" align="center" cellpadding="6" cellspacing="0" id="compTable">
 <caption>
 Features for System Administrators and Web Developers
 </caption>
