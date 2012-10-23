@@ -15,7 +15,7 @@
 
 
 # Importing media and metadata
-_**When importing multiple files into MDID, two separate management tasks must be performed in the following order. **_
+**_When importing multiple files into MDID, two separate management tasks must be performed in the following order._**
 
 ## Step 1: Import Media Files
 The image files should be imported first.  This is so that there is control over the value of the identifiers (the name of the file without the file extension) of each uploaded image file.  The identifiers will need to be known for a successful metadata import.
