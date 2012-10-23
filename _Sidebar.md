@@ -1,10 +1,9 @@
-
 <a href="https://github.com/hanleybrand/mdid3-sysadmin/wiki">All Pages</a>
 
 <ul>
-    <li>
+
       <strong>Install Guides</strong>
-    </li>
+
   
     <li>
       <strong>Make sure you read this: </strong><br><a href="/hanleybrand/mdid3-sysadmin/wiki/Updated-information-that-isn't-in-the-installation-guides">Updated information that isn't in the installation guides</a>
@@ -25,9 +24,9 @@
       <a href="/hanleybrand/mdid3-sysadmin/wiki/Setting-up-mdid2-to-mdid3-database-migration-RHEL">Setting up mdid2 to mdid3 database migration RHEL</a>
     </li>
 <hr>
-    <li>
+
       <strong>Running MDID3</strong>
-    </li>
+
     <li>
       <a href="/hanleybrand/mdid3-sysadmin/wiki/Collections,-storage-and-importing-media-and-metadata">Collections, storage and importing media and metadata</a>
     </li>
@@ -46,9 +45,9 @@
     </li>
 
 <hr>
-    <li>
+  
       <strong>Related Info</strong>
-    </li>
+  
     <li>
       <a href="/hanleybrand/mdid3-sysadmin/wiki/General-Resources-&amp;-Useful-Sites">General Resources &amp; Useful Sites</a>
     </li>
