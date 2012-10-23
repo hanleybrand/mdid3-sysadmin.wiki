@@ -1,13 +1,12 @@
 
 
-
 <a href="https://github.com/hanleybrand/mdid3-sysadmin/wiki">All Pages</a>
 
 <ul>
     <li>
       <strong>Install Guides</strong>
     </li>
-    <li>
+  
     <li>
       <strong>Make sure you read this: </strong><a href="/hanleybrand/mdid3-sysadmin/wiki/Updated-information-that-isn't-in-the-installation-guides">Updated information that isn't in the installation guides</a>
     </li>
