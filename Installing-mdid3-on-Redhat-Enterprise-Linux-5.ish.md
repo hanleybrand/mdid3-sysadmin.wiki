@@ -25,12 +25,14 @@ Then grab git-core
 
 ## Setup the install
 
-### Dependency isn't always a bad thing
+### YUM YUM!
 
-I was unable to find two packages that are part of the Windows 2008 & Ubuntu instructions, but the setup I was doing (all RHEL 5, LAMPy) seems to get by without them:
+> I was unable to find two packages that are part of the Windows 2008 & Ubuntu instructions, but the setup I was doing (all RHEL 5, LAMPy) seems to get by without them:
 
-* tdsodbc ( I think it's all handled by pyodbc/freetds/unixODBC )
-* libmysqlclient16-dev  ( I suspect this functionality is in MySQL-python26 )
+> * tdsodbc ( I think it's all handled by pyodbc/freetds/unixODBC )
+> * libmysqlclient16-dev  ( I suspect this functionality is in MySQL-python26 )
+
+RHEL is different from linux distros like Ubuntu because it is designed for stability over the newest features. For this reason, many python packages that would normally be installed via easy_install or pip need to be installed via YUM 
 
 Here are the packages that need to be installed in order (TODO: this list is from my notes and needs to be tested still)
 
