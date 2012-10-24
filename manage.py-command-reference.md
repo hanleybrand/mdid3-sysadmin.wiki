@@ -17,8 +17,8 @@ command reference
 </thead>
 <tbody>
 <tr>
-<th>changepassword</th>
-<td> content </td>
+<th align="right">changepassword</th>
+<td align="left"> content </td>
 </tr>
 <tr>
 <th> clean_pyc </th>
