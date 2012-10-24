@@ -17,51 +17,53 @@ command reference
 </thead>
 <tbody>
 <tr>
-<th align="right">changepassword</th>
-<td align="left"> content </td>
+<th align="right">changepassword [options] </th>
+<td align="left"> Change a user's password for django.contrib.auth. </td>
 </tr>
 <tr>
-<th align="right">clean_pyc </th>
-<td align="left">content</td></tr>
+<th align="right">clean_pyc [options] </th>
+<td align="left">Removes all python bytecode compiled files from the project.</td></tr>
 <tr>
-<th align="right">cleanup </th>
-<td align="left">content</td></tr>
+<th align="right">cleanup [options] </th>
+<td align="left">Can be run as a cronjob or directly to clean out old data from the database (only expired sessions at the moment).</td></tr>
 <tr>
-<th align="right">compile_pyc </th>
-<td align="left">content</td></tr>
+<th align="right">compile_pyc [options] </th>
+<td align="left">Compile python bytecode files for the project.</td></tr>
 <tr>
-<th align="right">compilemessages </th>
-<td align="left">content</td></tr>
+<th align="right">compilemessages [options] </th>
+<td align="left">Compiles .po files to .mo files for use with builtin gettext support.</td></tr>
 <tr>
-<th align="right">convert_to_south </th>
-<td align="left">content</td></tr>
+<th align="right">convert_to_south [options] </th>
+<td align="left">Quickly converts the named application to use South if it is currently using syncdb.</td></tr>
 <tr>
-<th align="right">create_app </th>
-<td align="left">content</td></tr>
+<th align="right">create_app [options] [appname] </th>
+<td align="left">Creates a Django application directory structure based on the specified template directory.</td></tr>
 <tr>
-<th align="right">create_command </th>
-<td align="left">content</td></tr>
+<th align="right">create_command [options] [appname] </th>
+<td align="left">Creates a Django management command directory structure for the given app name in the current directory.</td></tr>
 <tr>
-<th align="right">create_jobs </th>
-<td align="left">content</td></tr>
+<th align="right">create_jobs [options] [appname] </th>
+<td align="left">Creates a Django jobs command directory structure for the given app name in the current directory.</td></tr>
 <tr>
-<th align="right">createcachetable </th>
-<td align="left">content</td></tr>
+<th align="right">createcachetable [options] \<tablename\> </th>
+<td align="left">Creates the table needed to use the SQL cache backend.</td></tr>
 <tr>
 <th align="right">createsuperuser </th>
-<td align="left">content</td></tr>
+<td align="left">Used to create a superuser.</td></tr>
 <tr>
 <th align="right">datamigration </th>
-<td align="left">content</td></tr>
+<td align="left">Creates a new template data migration for the given app</td></tr>
 <tr>
 <th align="right">dbshell </th>
-<td align="left">content</td></tr>
+<td align="left">Runs the command-line client for specified database, or the default database if none is provided.</td></tr>
 <tr>
-<th align="right">describe_form </th>
-<td align="left">content</td></tr>
+<th align="right">describe_form [options] [app.model] </th>
+<td align="left">Outputs the specified model as a form definition to the shell.</td></tr>
 <tr>
-<th align="right">diffsettings </th>
-<td align="left">content</td></tr>
+<th align="right">diffsettings [options]</th>
+<td align="left">Displays differences between the current settings.py and Django's
+    default settings. Settings that don't appear in the defaults are
+    followed by "###".</td></tr>
 <tr>
 <th align="right">dumpdata </th>
 <td align="left">content</td></tr>
