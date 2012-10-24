@@ -1,27 +1,21 @@
 
-
-<body>
-    <table id="managepyref"
+<table id="managepyref"
            border="0"
            cellpadding="7"
            width="80%">
         <caption>
             command reference
         </caption>
-
         <colgroup>
             <col class="managepyrefh" />
             <col class="managepyref0" />
         </colgroup>
-
         <thead>
             <tr>
                 <th>&nbsp;</th>
-
                 <th>columnhead</th>
             </tr>
         </thead>
-
         <tbody>
             <tr>
                 <th>changepassword</th>
