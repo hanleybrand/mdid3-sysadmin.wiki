@@ -1,7 +1,6 @@
 <table id="managepyref"
 border="0"
-cellpadding="7"
-width="70%">
+cellpadding="7">
 <caption>
 command reference
 </caption>
