@@ -11,8 +11,8 @@ command reference
 </colgroup>
 <thead>
 <tr>
-<th>manage.py cmd</th>
-<th>help string</th>
+<th width="40%" align="right">manage.py cmd</th>
+<th width="60%" align="left">help string</th>
 </tr>
 </thead>
 <tbody>
