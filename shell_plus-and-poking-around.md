@@ -217,3 +217,14 @@ So going through that mess we might decide we're interested in the id, order, re
 
     >>> for item in items:
     ...     print item.id, item.order, item.record_id, item.title
+
+which outputs 
+
+> ```
+6 0 25 2012-07-15_23.19.45
+1 1 5 2012-07-15_22.02.08
+2 2 9 2012-07-15_22.26.58
+3 3 12 2012-07-15_22.36.08
+4 4 13 2012-07-15_22.42.59
+5 5 15 2012-07-15_22.43.59
+```
