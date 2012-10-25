@@ -129,6 +129,20 @@ Not super useful, so check the [dir](http://docs.python.org/library/functions.ht
 'validate_unique']
 ```
 
+Blerg. 
+
+That's a bit much, so to try to figure out what you actually want out of that, a quick for loop can help:
+
+```Python
+>>>for eachThing in dir(items[0]):
+...     try:
+...         print 'item.%s : ' % eachThing, eval( 'items[0].' + eachThing) 
+...     except:
+...         pass
+... 
+```
+
+So through trial and error we might decide we're interested in the id, order, record_id, title of each PresentationItem, so  we can get that list with a simple list 
 
     >>> for item in items:
     ...     print item.id, item.order, item.record_id, item.title
