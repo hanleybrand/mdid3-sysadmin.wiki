@@ -137,12 +137,83 @@ That's a bit much, so to try to figure out what you actually want out of that, a
 >>>for eachThing in dir(items[0]):
 ...     try:
 ...         print 'item.%s : ' % eachThing, eval( 'items[0].' + eachThing) 
-...     except:
-...         pass
+...     except:   # this is a bad habit
+...         pass  # but it stops syntax errors from the items[0].eachThing call
 ... 
 ```
 
-So through trial and error we might decide we're interested in the id, order, record_id, title of each PresentationItem, so  we can get that list with a simple list 
+> ```
+item.DoesNotExist :  <class 'rooibos.presentation.models.DoesNotExist'>
+item.MultipleObjectsReturned :  <class 'rooibos.presentation.models.MultipleObjectsReturned'>
+item.__class__ :  <class 'rooibos.presentation.models.PresentationItem'>
+item.__delattr__ :  <method-wrapper '__delattr__' of PresentationItem object at 0x10481d9d0>
+item.__dict__ :  {'presentation_id': 1L, '_presentation_cache': <Presentation: Presentation object>, '_state': <django.db.models.base.ModelState object at 0x10481dc90>, 'order': 0, '_record_cache': <Record: 2012-07-15_231945>, 'record_id': 25L, 'hidden': False, 'type': u'', 'id': 6L}
+item.__doc__ :  PresentationItem(id, presentation_id, record_id, hidden, type, order)
+item.__eq__ :  <bound method PresentationItem.__eq__ of <PresentationItem: PresentationItem object>>
+item.__format__ :  <built-in method __format__ of PresentationItem object at 0x10481d9d0>
+item.__getattribute__ :  <method-wrapper '__getattribute__' of PresentationItem object at 0x10481d9d0>
+item.__hash__ :  <bound method PresentationItem.__hash__ of <PresentationItem: PresentationItem object>>
+item.__init__ :  <bound method PresentationItem.__init__ of <PresentationItem: PresentationItem object>>
+item.__metaclass__ :  <class 'django.db.models.base.ModelBase'>
+item.__module__ :  rooibos.presentation.models
+item.__ne__ :  <bound method PresentationItem.__ne__ of <PresentationItem: PresentationItem object>>
+item.__new__ :  <built-in method __new__ of type object at 0x1037e1300>
+item.__reduce__ :  <bound method PresentationItem.__reduce__ of <PresentationItem: PresentationItem object>>
+item.__reduce_ex__ :  <built-in method __reduce_ex__ of PresentationItem object at 0x10481d9d0>
+item.__repr__ :  <bound method PresentationItem.__repr__ of <PresentationItem: PresentationItem object>>
+item.__setattr__ :  <method-wrapper '__setattr__' of PresentationItem object at 0x10481d9d0>
+item.__sizeof__ :  <built-in method __sizeof__ of PresentationItem object at 0x10481d9d0>
+item.__str__ :  <bound method PresentationItem.__str__ of <PresentationItem: PresentationItem object>>
+item.__subclasshook__ :  <built-in method __subclasshook__ of ModelBase object at 0x7fd2e2bf43b0>
+item.__weakref__ :  None
+item._annotation_filter :  <bound method PresentationItem._annotation_filter of <PresentationItem: PresentationItem object>>
+item._base_manager :  <django.db.models.manager.Manager object at 0x104707e50>
+item._collect_sub_objects :  <bound method PresentationItem._collect_sub_objects of <PresentationItem: PresentationItem object>>
+item._default_manager :  <django.db.models.manager.Manager object at 0x104707e50>
+item._deferred :  False
+item._get_FIELD_display :  <bound method PresentationItem._get_FIELD_display of <PresentationItem: PresentationItem object>>
+item._get_next_or_previous_by_FIELD :  <bound method PresentationItem._get_next_or_previous_by_FIELD of <PresentationItem: PresentationItem object>>
+item._get_next_or_previous_in_order :  <bound method PresentationItem._get_next_or_previous_in_order of <PresentationItem: PresentationItem object>>
+item._get_pk_val :  <bound method PresentationItem._get_pk_val of <PresentationItem: PresentationItem object>>
+item._get_unique_checks :  <bound method PresentationItem._get_unique_checks of <PresentationItem: PresentationItem object>>
+item._meta :  presentation.presentationitem
+item._perform_date_checks :  <bound method PresentationItem._perform_date_checks of <PresentationItem: PresentationItem object>>
+item._perform_unique_checks :  <bound method PresentationItem._perform_unique_checks of <PresentationItem: PresentationItem object>>
+item._presentation_cache :  Presentation object
+item._record_cache :  2012-07-15_231945
+item._set_pk_val :  <bound method PresentationItem._set_pk_val of <PresentationItem: PresentationItem object>>
+item._state :  <django.db.models.base.ModelState object at 0x10481dc90>
+item.annotation :  None
+item.annotation_getter :  <bound method PresentationItem.annotation_getter of <PresentationItem: PresentationItem object>>
+item.annotation_setter :  <bound method PresentationItem.annotation_setter of <PresentationItem: PresentationItem object>>
+item.clean :  <bound method PresentationItem.clean of <PresentationItem: PresentationItem object>>
+item.clean_fields :  <bound method PresentationItem.clean_fields of <PresentationItem: PresentationItem object>>
+item.date_error_message :  <bound method PresentationItem.date_error_message of <PresentationItem: PresentationItem object>>
+item.delete :  <bound method PresentationItem.delete of <PresentationItem: PresentationItem object>>
+item.duplicate :  <bound method PresentationItem.duplicate of <PresentationItem: PresentationItem object>>
+item.full_clean :  <bound method PresentationItem.full_clean of <PresentationItem: PresentationItem object>>
+item.get_fieldvalues :  <bound method PresentationItem.get_fieldvalues of <PresentationItem: PresentationItem object>>
+item.hidden :  False
+item.id :  6
+item.media :  <django.db.models.fields.related.RelatedManager object at 0x104790e90>
+item.objects :  item.order :  0
+item.pk :  6
+item.prepare_database_save :  <bound method PresentationItem.prepare_database_save of <PresentationItem: PresentationItem object>>
+item.presentation :  Presentation object
+item.presentation_id :  1
+item.record :  2012-07-15_231945
+item.record_id :  25
+item.save :  <bound method PresentationItem.save of <PresentationItem: PresentationItem object>>
+item.save_base :  <bound method PresentationItem.save_base of <PresentationItem: PresentationItem object>>
+item.serializable_value :  <bound method PresentationItem.serializable_value of <PresentationItem: PresentationItem object>>
+item.title :  2012-07-15_23.19.45
+item.title_from_fieldvalues :  <bound method PresentationItem.title_from_fieldvalues of <PresentationItem: PresentationItem object>>
+item.type :  
+item.unique_error_message :  <bound method PresentationItem.unique_error_message of <PresentationItem: PresentationItem object>>
+item.validate_unique :  <bound method PresentationItem.validate_unique of <PresentationItem: PresentationItem object>>```
+
+
+So going through that mess we might decide we're interested in the id, order, record_id, title of each PresentationItem, so  we can get that list with a simple list 
 
     >>> for item in items:
     ...     print item.id, item.order, item.record_id, item.title
