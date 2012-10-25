@@ -126,8 +126,8 @@ Not super useful, so check the [dir](http://docs.python.org/library/functions.ht
 'delete', 'duplicate', 'full_clean', 'get_fieldvalues', 'hidden', 'id', 'media', 'objects', 'order',  
 'pk', 'prepare_database_save', 'presentation', 'presentation_id', 'record', 'record_id', 'save',  
 'save_base', 'serializable_value', 'title', 'title_from_fieldvalues', 'type', 'unique_error_message',  
-'validate_unique']
-```
+'validate_unique']```
+
 
 Blerg. 
 
