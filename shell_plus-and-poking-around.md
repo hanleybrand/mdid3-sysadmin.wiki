@@ -133,7 +133,7 @@ Blerg.
 
 That's a bit much, so to try to figure out what you actually want out of that, a quick for loop can help:
 
-```Python
+```python
 >>>for eachThing in dir(items[0]):
 ...     try:
 ...         print 'item.%s : ' % eachThing, eval( 'items[0].' + eachThing) 
