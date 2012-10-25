@@ -115,8 +115,8 @@ Not super useful, so check the [dir](http://docs.python.org/library/functions.ht
     >>> dir(items[0])
 
 > ```['DoesNotExist', 'MultipleObjectsReturned', '__class__', '__delattr__', '__dict__', '__doc__', 
-> ```'__eq__', '__format__', '__getattribute__', '__hash__', '__init__', '__metaclass__', '__module__',  
-> ```'__ne__', '__new__', '__reduce__', '__reduce_ex__', '__repr__', '__setattr__', '__sizeof__', '__str__',  
+    '__eq__', '__format__', '__getattribute__', '__hash__', '__init__', '__metaclass__', '__module__',  
+'__ne__', '__new__', '__reduce__', '__reduce_ex__', '__repr__', '__setattr__', '__sizeof__', '__str__',  
 > ```'__subclasshook__', '__weakref__', '_annotation_filter', '_base_manager', '_collect_sub_objects',  
 > ```'_default_manager', '_deferred', '_get_FIELD_display', '_get_next_or_previous_by_FIELD',  
 > ```'_get_next_or_previous_in_order', '_get_pk_val', '_get_unique_checks', '_meta', '_perform_date_checks',  
