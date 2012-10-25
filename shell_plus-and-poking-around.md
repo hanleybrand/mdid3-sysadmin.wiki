@@ -96,3 +96,14 @@ You can get media objects based on the record they're associated with:
     >>> m.get_absolute_file_path()
 
 > u'/var/local/mdid-storage/personal/full/_img__1_12104.jpg'
+
+
+## Presentations and PresentationItems
+
+    >>> p = Presentation.objects.get(id=1)
+    >>> p
+
+> ```<Presentation: Presentation object>```
+
+    >>> for item in items:
+    ...     print item.id, item.order, item.record_id, item.title
