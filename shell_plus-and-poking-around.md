@@ -105,5 +105,12 @@ You can get media objects based on the record they're associated with:
 
 > ```<Presentation: Presentation object>```
 
+    >>> items = p.items.select_related('record').filter(hidden=False)
+    >>> items
+
+> ```[<PresentationItem: PresentationItem object>, <PresentationItem: PresentationItem object>, <PresentationItem: PresentationItem object>, <PresentationItem: PresentationItem object>, <PresentationItem: PresentationItem object>, <PresentationItem: PresentationItem object>]```
+
+Not super useful, so check the [dir](http://docs.python.org/library/functions.html#dir)(items[0]) (items is a list of PresentationItem objects, so dir(items) will just give us the methods for a list, whereas dir(items[0]) is the same as dir(<PresentationItem: PresentationItem object>)
+
     >>> for item in items:
     ...     print item.id, item.order, item.record_id, item.title
