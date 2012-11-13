@@ -37,3 +37,8 @@ The first line of the CSV file should list the names of all of the fields.  The 
 * Click on ‘Import File’, the Jobs screen loads and shows the status of the job you just ran, refresh the page to see if the job completed successfully
 * Upon successful import of the metadata, all of the images that were imported should now have a title, description, artist, etc
 * If images, metadata or both do not show up when browsing or searching MDID, SOLR may need to reindex
+
+
+***
+
+see http://sites.jmu.edu/mdidhelp/532 for more information on curation.
