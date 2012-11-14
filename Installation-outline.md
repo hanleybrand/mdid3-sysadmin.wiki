@@ -16,10 +16,14 @@
 <tr>
 <td>Ubuntu</td>
 <td><pre><code>sudo apt-get install git-core</code></pre></td>
+<td>Mac OS X</td>
+<td>Github for Mac</td>
 </tr>
 <tr>
 <td>Red Hat</td>
 <td><pre><code>sudo yum install git-core</code></pre></td>
+<td>Windows 2008</td>
+<td>Github for Windows</td>
 </tr>
 </table>
 
