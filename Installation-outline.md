@@ -15,11 +15,11 @@
 <table>
 <tr>
 <td>Ubuntu</td>
-<td>```sudo apt-get install git-core</td>
+<td>    sudo apt-get install git-core</td>
 </tr>
 <tr>
 <td>Red Hat</td>
-<td>```sudo yum install git-core</td>
+<td>    sudo yum install git-core</td>
 </tr>
 </table>
 
