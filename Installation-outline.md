@@ -16,8 +16,12 @@
 <tr>
 <td>Ubuntu</td>
 <td>```sudo apt-get install git-core</td>
+</tr>
+<tr>
 <td>Red Hat</td>
 <td>```sudo yum install git-core</td>
+</tr>
+</table>
 
 ### Create MDID user account (this allows mdid3 to run programs on it’s
 own behalf)
