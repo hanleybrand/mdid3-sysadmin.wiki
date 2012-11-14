@@ -12,8 +12,12 @@
 
 ### Install Git (non-optional)
 
-    sudo apt-get install git-core
-
+<table>
+<tr>
+<td>Ubuntu</td>
+<td>```sudo apt-get install git-core</td>
+<td>Red Hat</td>
+<td>```sudo yum install git-core</td>
 
 ### Create MDID user account (this allows mdid3 to run programs on it’s
 own behalf)
