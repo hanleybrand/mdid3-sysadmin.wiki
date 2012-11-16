@@ -23,11 +23,11 @@ confirm via $ /usr/sbin/apachectl -V
 
 > Architecture:   32-bit
 
-> Server MPM:     **Worker**
+>     Server MPM:     **Worker**
 
 >  threaded:     yes (fixed thread count)
 
->     forked:     yes (variable process count)
+>  forked:     yes (variable process count)
 
 > Server compiled with....
 
