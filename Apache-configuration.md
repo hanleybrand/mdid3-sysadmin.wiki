@@ -1,6 +1,6 @@
 ## MPM not Pre-fork[1]
 
->
+> "The worker MPM uses multiple child processes with many threads each. Each thread handles one connection at a time. Worker generally is a good choice for high-traffic servers because it has a smaller memory footprint than the prefork MPM." - [Switching Apache from Prefork to Worker MPM in RHEL / CentOS 5.x / Fedora 13](1)
 
 Modify ```/etc/sysconfig/httpd```  the following line is **uncommented**:
 
