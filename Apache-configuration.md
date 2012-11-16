@@ -1,6 +1,9 @@
 ## MPM not Pre-fork
 
-Modify /etc/sysconfig/httpd & uncomment the following line:
+Modify ```/etc/sysconfig/httpd```  the following line is **uncommented**:
 
-    #HTTPD=/usr/sbin/httpd.worker
+    HTTPD=/usr/sbin/httpd.worker
 
+Apache must be restarted after that, either via
+
+    sudo apachectl restart
