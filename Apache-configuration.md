@@ -20,11 +20,17 @@ or
 confirm via $ /usr/sbin/apachectl -V
 
 > Server version: Apache/2.2.3
+
 > Architecture:   32-bit
+
 > Server MPM:     **Worker**
+
 >  threaded:     yes (fixed thread count)
+
 >     forked:     yes (variable process count)
+
 > Server compiled with....
+
 >  -D APACHE_MPM_DIR="server/mpm/worker"
 
 ..etc...
