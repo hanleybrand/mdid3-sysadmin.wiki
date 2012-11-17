@@ -10,7 +10,7 @@
 
 MDID3 is a django web application that requires at minimum to run:
 
-* a web server capable of serving WSGI applications, either using mod_wsgi with Apache httpd2 or other alternative that works similarly (e.g. uWSGI & nginx)
+* a web server capable of serving WSGI applications, either using mod_wsgi with Apache httpd2 or other alternative that works similarly (e.g. uWSGI & nginx) or Microsoft IIS with [pyisapie](http://sourceforge.net/apps/trac/pyisapie)
     * the webserver needs to be able to run python as a daemon for worker processes like image processing, data import, etc.
 * a solr server for search
 * a database server - all installations are currently based in MySQL or MS SQL Server, but Postgress should theoretically work - let us know, won't you?  
