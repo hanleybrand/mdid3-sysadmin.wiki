@@ -8,24 +8,14 @@
 
 > OS, basic stack, etc. 
 
+MDID3 is a django web application that requires at minimum to run:
+
+* a web server capable of serving WSGI applications, either using mod_wsgi with Apache httpd2 or other alternative that works similarly (e.g. uWSGI & nginx)
+    * the webserver needs to be able to run python as a daemon for worker processes like image processing, data import, etc.
+* a solr server for search
+* a database server - all installations are currently based in MySQL or MS SQL Server, but Postgress should theoretically work - let us know, won't you?  
 
 
-### Install Git (non-optional)
-
-<table>
-<tr>
-<td>Ubuntu</td>
-<td><pre><code>sudo apt-get install git-core</code></pre></td>
-<td>Mac OS X</td>
-<td>Github for Mac</td>
-</tr>
-<tr>
-<td>Red Hat</td>
-<td><pre><code>sudo yum install git-core</code></pre></td>
-<td>Windows 2008</td>
-<td>Github for Windows</td>
-</tr>
-</table>
 
 ### Create MDID user account (this allows mdid3 to run programs on it’s
 own behalf)
@@ -52,6 +42,26 @@ own behalf)
 ### Log out of the command line and log back in
 
 * * * * *
+
+## Software package installation
+
+### Install Git (non-optional)
+
+<table>
+<tr>
+<td>Ubuntu</td>
+<td><pre><code>sudo apt-get install git-core</code></pre></td>
+<td>Mac OS X</td>
+<td>Github for Mac</td>
+</tr>
+<tr>
+<td>Red Hat</td>
+<td><pre><code>sudo yum install git-core</code></pre></td>
+<td>Windows 2008</td>
+<td>Github for Windows</td>
+</tr>
+</table>
+
 
 ## Install Dependencies
 -----------------------------------
