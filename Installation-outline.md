@@ -3,20 +3,18 @@
 
 
 
-## the Foundation
+# Introduction
 --------------------
 
-> OS, basic stack, etc. 
+MDID3 is a [django 1.2.x web application](https://docs.djangoproject.com/en/1.2/) that requires at minimum to run:
 
-MDID3 is a django web application that requires at minimum to run:
-
-* a web server capable of serving WSGI applications, either using mod_wsgi with Apache httpd2 or other alternative that works similarly (e.g. uWSGI & nginx) or Microsoft IIS with [pyisapie](http://sourceforge.net/apps/trac/pyisapie)
+* a web server capable of serving WSGI applications, either using [mod_wsgi](http://code.google.com/p/modwsgi/) with [Apache HTTP Server](http://httpd.apache.org) or other alternative that works similarly (e.g.[uWSGI ](https://github.com/unbit/uwsgi-docs#readme) & [nginx](http://wiki.nginx.org/Main)) or [Microsoft IIS](http://www.iis.net) with [pyisapie](http://sourceforge.net/apps/trac/pyisapie)
     * the webserver needs to be able to run python as a daemon for worker processes like image processing, data import, etc.
-* a solr server for search
-* a cache server like memcached or couchbase server
-* a database server - all installations are currently based in MySQL or MS SQL Server, but Postgress should theoretically work - let us know, won't you?  
+* a [Apache Solr](http://lucene.apache.org/solr/) server for search
+* a memory object caching server like[memcached](http://memcached.org) or [http://www.couchbase.com/couchbase-server/overview](Couchbase Server)
+* a database server - all installations are currently based in [mySQL](http://www.mysql.com/downloads/mysql/) or MS SQL Server, but Postgress should theoretically work - let us know, won't you?  
 
-
+## Setup user accounts
 
 ### Create MDID user account (this allows mdid3 to run programs on it’s
 own behalf)
