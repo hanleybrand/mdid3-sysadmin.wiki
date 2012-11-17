@@ -1,6 +1,5 @@
-
+&nbsp;
 # Introduction
---------------------
 
 MDID3 is a [django 1.2.x web application](https://docs.djangoproject.com/en/1.2/) that requires at minimum to run:
 
