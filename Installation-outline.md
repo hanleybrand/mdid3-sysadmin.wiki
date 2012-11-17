@@ -32,7 +32,7 @@ own behalf)
 
     sudo adduser mdid
 
-### Add your admin account (not the mdid utility account) to the staff group
+### Add admin account (not the mdid utility account) to the staff group
 
     sudo nano /etc/group
 
@@ -53,24 +53,24 @@ own behalf)
 
 * * * * *
 
-apt-get & easy-install Dependencies
+## Install Dependencies
 -----------------------------------
 
+### Management systems
 
-First, make sure your installation is up to date
+> Ubuntu - apt-get
+> Redhat - yum
+> Windows - download executables
+> Mac OS X - homebrew / macports / download & compile source
+
+
+### Update installation
 
     sudo apt-get -y upgrade && install
 
 
-Install additional Ubuntu software needed to run mdid (aka dependencies)
-with apt-get
 
-    sudo apt-get install openjdk-6-jre-headless python-setuptools libjpeg62-dev /
-    unixodbc unixodbc-dev freetds-dev tdsodbc python-dev libmysqlclient16-dev /
-    python-ldap python-memcache memcached libapache2-mod-wsgi g++ mysql-server
-
-
-Install python packages with easy-install
+Install python packages using PIP
 
     sudo easy_install pyodbc mysql-python pil python-dateutil flickrapi werkzeug reportlab
 
