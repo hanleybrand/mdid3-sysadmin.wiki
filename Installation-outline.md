@@ -9,31 +9,6 @@ MDID3 is a [django 1.2.x web application](https://docs.djangoproject.com/en/1.2/
 * a memory object caching server like[memcached](http://memcached.org) or [Couchbase Server](http://www.couchbase.com/couchbase-server/overview)
 * a database server - all installations are currently based in [mySQL](http://www.mysql.com/downloads/mysql/) or MS SQL Server, but Postgress should theoretically work - let us know, won't you?  
 
-## Setup user accounts
-
-### Create MDID user account (this allows mdid3 to run programs on it’s
-own behalf)
-
-    sudo adduser mdid
-
-### Add admin account (not the mdid utility account) to the staff group
-
-    sudo nano /etc/group
-
-### Find the following line and append your username (not mdid)
-
-    staff:x:50:
-
-> it will look like this when you’ve done it
->
->     staff:x:50:mdid3admin:
->
-> (**ctrl-x** will exit, prompting you to "*save modified buffer*" (i.e.
-> the file you have open) - type “y” and the return/enter key to save
-> before exiting )
-
-
-### Log out of the command line and log back in
 
 * * * * *
 
@@ -81,6 +56,34 @@ Install python packages using PIP
 
 
 * * * * *
+
+## Setup user accounts
+
+### Create MDID user account (this allows mdid3 to run programs on it’s
+own behalf)
+
+    sudo adduser mdid
+
+### Add admin account (not the mdid utility account) to the staff group
+
+    sudo nano /etc/group
+
+### Find the following line and append your username (not mdid)
+
+    staff:x:50:
+
+> it will look like this when you’ve done it
+>
+>     staff:x:50:mdid3admin:
+>
+> (**ctrl-x** will exit, prompting you to "*save modified buffer*" (i.e.
+> the file you have open) - type “y” and the return/enter key to save
+> before exiting )
+
+
+### Log out of the command line and log back in
+
+
 
 Download and Install MDID3
 --------------------------
