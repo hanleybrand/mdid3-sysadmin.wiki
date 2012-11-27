@@ -82,9 +82,7 @@ $.ajax("file", function(data) {
     file = data;
     if (file && image) render([file, image]);
 });
-```
 
-```javascript
 $.ajax("image", function(data) {
     image = data;
 if (file && image) render([file, image]);
@@ -92,152 +90,98 @@ if (file && image) render([file, image]);
 ```
 
 
+```javascript
+$.when($.ajax("file"), $.ajax("image")).then(render);
+```
 
-$.when($.ajax("file"), $.ajax(
-"image")).then(render);
 
-    Return deferred from your objects.
+## Return deferred from your objects.
 
-    function ImagesLoaded() {
-    
-    
-      var deferred = $.Deferred();
-      loadImages(function() {
-    
-    
+```javascript
+function ImagesLoaded() {
+
+    var deferred = $.Deferred();
+
+    loadImages(function() {
         deferred.resolve();
-    
-    
-      });
-      return deferred;
-   
-    }
-
-    $.when(ImagesLoaded(), $.ajax("menu_data"))
-      .then(drawMenu);
-  
-    Using callbacks without deferred.
-    
-    
-            
-        
-    
-    
-        
-            
-    $.ajax("me/friends", function(friends)
-    {
-      getMovies(friends, function(movies) {
-    
-    
-        getTitles(movies, alert);
-      });
     });
-    
-    
-            
-        
-    
 
+    return deferred;
+}
 
-    
-        
-            
-    No nested callbacks with Deferred.pipe
-    
-    
-            
-        
-    
-    
-        
-            
-    
-    
-        $.ajax("me/friends")
-            
-        
-          .pipe(getMovies)
-          .pipe(getTitles)
-          .done(alert);
-    
-    
-        
-    
-    Pipe takes a function that returns a deferred.  By returning a function
-        we are allowing for lazy execution.
-        
-    
-    
-            
-        
-    
+$.when(ImagesLoaded(), $.ajax("menu_data")).then(drawMenu);
+```
 
+## Using callbacks without deferred.
+```javascript
+$.ajax("me/friends", function(friends){
+    getMovies(friends, function(movies) {
+        getTitles(movies, alert);
+    });
+});
+```
+    
+## No nested callbacks with Deferred.pipe
 
-    
+```javascript
+$.ajax("me/friends")
+    .pipe(getMovies)
+    .pipe(getTitles)
+    .done(alert);
+```   
+> Pipe takes a function that returns a deferred.  By returning a function we are allowing for lazy execution.
         
-            
-    
-First the callback way.
+### First the callback way:
+```javascript
+function getMovies(friends, callback) {
+    var movieCalls = [];
+    friends.forEach(function(friend) {
 
-    function getMovies(friends, callback) {
-        var movieCalls = [];
-      friends.forEach(function(friend) {
-        $.ajax("movies/" +
-        friend.id, function(movie) {
-          if (movieCalls.length == friends.length) {
-        
-    
+    $.ajax("movies/" + friend.id, function(movie) {
+        if (movieCalls.length == friends.length) {
             callback(Array.concatMultiple(movieCalls));
-          }
-        });
-      });
-
+        }
+    });
+});
+```
     
-Deferred, Cheaper than we thought ...
- 
+### Deferred, Cheaper than we thought ...
+
+```javascript
 function getMovies() {
-  return $.when($.map(friends, function(friend) {
-	
-
-
-	    return $.ajax("movies/" +
-		friend.id);  })).pipe(Array.concatMultiple);
+    return $.when($.map(friends, function(friend) {
+        return $.ajax("movies/" + friend.id);  
+    })).pipe(Array.concatMultiple);
 }
+```
 
-  
-Easy to mix with callbacks
+## Easy to mix with callbacks
 
+```javascript
 function AsyncMessage(msg, delay, callback) {
-  var deferred = new $.Deferred();
-  deferred.done(callback);
-  setTimeout(function() {
-    deferred.resolve(msg);
-	
 
-  }, delay);
-  return deferred;
+    var deferred = new $.Deferred();
+    deferred.done(callback);
+
+    setTimeout(function() {
+        deferred.resolve(msg);
+    }, delay);
+
+    return deferred;
 }
-
-	
-
 AsyncMessage("hi", 10, alert);
 	
-
 AsyncMessage("hi", 10).done(alert);
-	
 
 AsyncMessage("hi", 10, alert).done(alert);
+```
+
+## What if we mixed all these together?
+
+* Decoupling Multiple callbacks
+* Simplify Multiple Dependencies
+* No nested callbacks with pipe
+* Easy to mix with callbacks (legacy code)
 
 
-What if we mixed all these together?
-
-
-	Decoupling Multiple callbacks.
-	Simplify Multiple Dependencies.
-	No nested callbacks with pipe.
-	Easy to mix with callbacks (legacy code)
-
-
-	We get loosely coupled code with simplified dependency handling
-		and fewer nested callbacks.
+## We get loosely coupled code with simplified dependency handling and fewer nested callbacks.
