@@ -51,6 +51,7 @@ $.ajax("somefile", {
 $.ajax("somefile")
     .done(render)
     .fail(errorMessage);
+
 ```           
   
 ## Decoupling Multiple callbacks.
@@ -63,6 +64,7 @@ $.ajax("somefile", function(data) {
 
 var someFile = $.ajax("somefile").done(save);
 someFile.done(render)
+
 ```
 
 > **Note** If the asynchronous function has already finished then render executes immediately.
