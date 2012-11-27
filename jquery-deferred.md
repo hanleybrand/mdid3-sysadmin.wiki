@@ -11,12 +11,12 @@ It's a chainable utility object that can register multiple callbacks into callba
                     
 ##jQuery.Deferred Basics
                 
-```var deferred = new $.Deferred();```
+    var deferred = new $.Deferred();
                         
-done() - Adds a callback to the "done" queue.
-fail() -&nbsp;Adds a callback to the "fail" queue.
-resolve() - Executes all queued "done" callbacks with provided&nbsp;arguments.
-reject() -&nbsp;Executes all queued "fail" callbacks with  provided&nbsp;arguments.
+> done() - Adds a callback to the "done" queue.
+> fail() -&nbsp;Adds a callback to the "fail" queue.
+> resolve() - Executes all queued "done" callbacks with provided&nbsp;arguments.
+> reject() -&nbsp;Executes all queued "fail" callbacks with  provided&nbsp;arguments.
            
          
 ```javascript
