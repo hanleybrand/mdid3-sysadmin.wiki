@@ -120,7 +120,7 @@ $.ajax("me/friends", function(friends){
     });
 });
 ```
-    
+ 
 ## No nested callbacks with Deferred.pipe
 
 ```javascript
@@ -128,10 +128,11 @@ $.ajax("me/friends")
     .pipe(getMovies)
     .pipe(getTitles)
     .done(alert);
-```   
+```
+
 > Pipe takes a function that returns a deferred.  By returning a function we are allowing for lazy execution.
-        
-### First the callback way:
+
+## First the callback way:
 
 ```javascript
 function getMovies(friends, callback) {
