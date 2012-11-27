@@ -1,5 +1,3 @@
-    
-                    
 # jQuery Deferred
 
 ## Escaping from callback Hell
@@ -38,19 +36,16 @@ deferred.done(function(message) {
 ```
 
 
-> jQuery ajax&nbsp;functions return XHR objects that act like deferred.
-
+## jQuery ajax&nbsp;functions return XHR objects that act like deferred.
 
 ```javascript
 $.ajax("somefile", {
     success: render,
     error: errorMessage
 }); 
-```   
+```
 
-
-Is equalivalent to:
-
+> is equalivalent to:
 
 ```javascript
 $.ajax("somefile")
@@ -68,7 +63,6 @@ $.ajax("somefile", function(data) {
 
 var someFile = $.ajax("somefile").done(save);
 someFile.done(render)
-```
 ```
 
 > **Note** If the asynchronous function has already finished then render executes immediately.
