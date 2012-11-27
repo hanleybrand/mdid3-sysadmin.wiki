@@ -14,8 +14,11 @@ It's a chainable utility object that can register multiple callbacks into callba
     var deferred = new $.Deferred();
                         
 > done() - Adds a callback to the "done" queue.
+
 > fail() -&nbsp;Adds a callback to the "fail" queue.
+
 > resolve() - Executes all queued "done" callbacks with provided&nbsp;arguments.
+
 > reject() -&nbsp;Executes all queued "fail" callbacks with  provided&nbsp;arguments.
            
          
@@ -26,11 +29,11 @@ deferred.done(function(message) {
 &nbsp; alert(message);
 });
 
-    deferred.resolve("Hello World!");
+deferred.resolve("Hello World!");
 
-    deferred.done(function(message) {
+deferred.done(function(message) {
     also_gets_hello_world(message);
-    });
+});
     // deferreds are immutable
 
 ```
