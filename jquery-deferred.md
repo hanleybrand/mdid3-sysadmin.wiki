@@ -35,7 +35,6 @@ deferred.done(function(message) {
 // deferreds are immutable
 ```
 
-
 ## jQuery ajax&nbsp;functions return XHR objects that act like deferred.
 
 ```javascript
@@ -51,8 +50,8 @@ $.ajax("somefile", {
 $.ajax("somefile")
     .done(render)
     .fail(errorMessage);
-```           
-  
+```
+
 ## Decoupling Multiple callbacks.
 
 ```javascript
@@ -76,16 +75,22 @@ someFile.done(render)
 
 ##Simplify Multiple Dependencies with $.when
 
+```javascript
 var file, image;
-$.ajax("file", function(data) {
-file = data;
-if (file &amp;&amp; image) render([file, image]);
-});
 
-$.ajax("image", function(data) {
-image = data;
-if (file &amp;&amp; image) render([file, image]);
+$.ajax("file", function(data) {
+    file = data;
+    if (file && image) render([file, image]);
 });
+```
+
+```javascript
+$.ajax("image", function(data) {
+    image = data;
+if (file && image) render([file, image]);
+});
+```
+
 
 
 $.when($.ajax("file"), $.ajax(
