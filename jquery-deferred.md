@@ -132,6 +132,7 @@ $.ajax("me/friends")
 > Pipe takes a function that returns a deferred.  By returning a function we are allowing for lazy execution.
         
 ### First the callback way:
+
 ```javascript
 function getMovies(friends, callback) {
     var movieCalls = [];
