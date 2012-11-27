@@ -50,7 +50,8 @@ $.ajax("somefile", {
 ```javascript
 $.ajax("somefile")
     .done(render)
-    .fail(errorMessage);```           
+    .fail(errorMessage);
+```           
   
 ## Decoupling Multiple callbacks.
 
@@ -61,12 +62,11 @@ $.ajax("somefile", function(data) {
 });
 
 var someFile = $.ajax("somefile").done(save);
-someFile.done(render)```
+someFile.done(render)
+```
 
 > **Note** If the asynchronous function has already finished then render executes immediately.
-  
 
-  
 ## How is deferred useful?
 
 * Decoupling Multiple callbacks.
