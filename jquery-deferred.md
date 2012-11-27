@@ -1,4 +1,3 @@
-
     
                     
 # jQuery Deferred
@@ -18,7 +17,8 @@ done() - Adds a callback to the "done" queue.
 fail() -&nbsp;Adds a callback to the "fail" queue.
 resolve() - Executes all queued "done" callbacks with provided&nbsp;arguments.
 reject() -&nbsp;Executes all queued "fail" callbacks with  provided&nbsp;arguments.
-                    
+           
+         
 ```javascript
 var deferred = new $.Deferred();
         
