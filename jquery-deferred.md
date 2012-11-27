@@ -34,36 +34,40 @@ deferred.resolve("Hello World!");
 deferred.done(function(message) {
     also_gets_hello_world(message);
 });
-    // deferreds are immutable
-
+// deferreds are immutable
 ```
+
 
 > jQuery ajax&nbsp;functions return XHR objects that act like deferred.
 
+
 ```javascript
-	$.ajax("somefile", {
-    &nbsp; success: render,
-    &nbsp; error: errorMessage
-    });
+$.ajax("somefile", {
+    success: render,
+    error: errorMessage
+}); 
 ```    
+
 
 Is equalivalent to:
 
-```javascript
-    $.ajax("somefile")
-        .done(render)
-        .fail(errorMessage);
-            
-  
-                Decoupling Multiple callbacks.
 
-    $.ajax("somefile", function(data) {
+```javascript
+$.ajax("somefile")
+    .done(render)
+    .fail(errorMessage);
+```            
+  
+## Decoupling Multiple callbacks.
+
+```javascript
+$.ajax("somefile", function(data) {
     save(data);
     render(data);
-    });
+});
 
-    var someFile = $.ajax("somefile").done(save);
-    someFile.done(render);
+var someFile = $.ajax("somefile").done(save);
+someFile.done(render)
 ```
 
 > **Note** If the asynchronous function has already finished then render executes immediately.
