@@ -98,7 +98,7 @@ Well, probably not. At least not all of the time.
 
 In the spirit of honesty, and lending a dose of reality to the above instructions:   
 
-it is almost never as simple as I described above, but I've never had a problem that googling "what git said" didn't get me out of.  
+It is sometimes not-quite-as-simple as I described above, but I've never had a problem that googling "what git said" didn't get me out of.  
 
 An example, which I edited out of the instructions from when I went to apply the new files but which shows what working with git is often like, at least for me:
 ```
