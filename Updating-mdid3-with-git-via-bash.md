@@ -9,6 +9,15 @@ https://github.com/cit-jmu/rooibos/issues
 
 AND ALSO - Consider doing a git tutorial. It's a neat system in and of itself that has number of potential uses (even if you're not a developer at all - it's kind of like a free command line driven version of that Apple time machine, minus the fancy zooming things) 
 
+* http://try.github.com/levels/1/challenges/1
+* http://blip.tv/scott-chacon/git-talk-4113729
+* http://www.codeschool.com/courses/git-real (requires subscription to codeschool)
+
+a bunch of tutorials and resources are collected here: * http://sixrevisions.com/resources/git-tutorials-beginners/
+
+***
+
+
 ## Branching is best
 It's best if you keep your server on it's own branch - this gives you the ability to switch to the canonical experimental branch, update, merge & confirm there are not problems after updating and then re-merge experimental with your own custom branch. This may seem like an extra step, but it's worth keeping your own modifications segmented away from the official repos. 
 
