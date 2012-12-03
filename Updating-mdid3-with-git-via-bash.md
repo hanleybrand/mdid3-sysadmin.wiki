@@ -10,6 +10,10 @@ https://github.com/cit-jmu/rooibos/issues
 ## Branching is best
 It's best if you keep your server on it's own branch - this gives you the ability to switch to the canonical experimental branch, update, merge & confirm there are not problems after updating and then re-merge experimental with your own custom branch. This may seem like an extra step, but it's worth keeping your own modifications segmented away from the official repos. 
 
+## Important note
+
+> Always run ```python manage.py syncdb``` and then restart your webserver after updating files - many kinds of changes can cause hard-to-notice through extremely bizarre behaviors if the database is not synced with the current software - even data loss (or at least data mangling) is possible. So just do it. 
+
 ### How to set this up 
 
 After you've successfully installed, create a branch before making changes (I'm calling it 'ourSite' below). This can also be done directly after a successful fetch/merge from upstream (upstream is the standard name for a git repo that you've cloned, i.e. that you can not push to - in our collective case, upstream would be git://github.com/cit-jmu/rooibos.git ):
@@ -84,7 +88,7 @@ Now, if there's no conflicts the output on your second merge will look like the 
 
 If there are conflicts, read this:  http://genomewiki.ucsc.edu/index.php/Resolving_merge_conflicts_in_Git
 
-Lastly, you'll almost always need to restart web services - either via ```sudo apachectl restart``` or ```iisreset``` depending. 
+Lastly, you'll almost always need to ```python manage.py syncdb``` ad then restart web services - either via ```sudo apachectl restart``` or ```iisreset``` depending. 
 
 And hopefully, you've successfully updated!
 
