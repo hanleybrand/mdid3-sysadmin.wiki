@@ -7,6 +7,8 @@ ALSO - having a github account will enable participation in community wikis, etc
 ALSO - if you find an issue with mdid3, it's probably best to file it here, at least when you're sure what's causing the problem:  
 https://github.com/cit-jmu/rooibos/issues
 
+AND ALSO - Consider doing a git tutorial. It's a neat system in and of itself that has number of potential uses (even if you're not a developer at all - it's kind of like a free command line driven version of that Apple time machine, minus the fancy zooming things) 
+
 ## Branching is best
 It's best if you keep your server on it's own branch - this gives you the ability to switch to the canonical experimental branch, update, merge & confirm there are not problems after updating and then re-merge experimental with your own custom branch. This may seem like an extra step, but it's worth keeping your own modifications segmented away from the official repos. 
 
