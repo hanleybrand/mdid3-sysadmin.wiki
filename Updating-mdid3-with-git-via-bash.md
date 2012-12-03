@@ -12,7 +12,7 @@ It's best if you keep your server on it's own branch - this gives you the abilit
 
 ## Important note
 
-> Always run ```python manage.py syncdb``` and then restart your webserver after updating files - many kinds of changes can cause hard-to-notice through extremely bizarre behaviors if the database is not synced with the current software - even data loss (or at least data mangling) is possible. So just do it. 
+> Always run ```python manage.py syncdb``` and then restart your webserver after pulling an update from github - some changes can cause hard-to-notice through extremely bizarre behaviors if the database is not synced  - even data loss (or at least data mangling) is possible. So just do it. 
 
 ### How to set this up 
 
