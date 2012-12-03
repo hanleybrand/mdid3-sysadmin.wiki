@@ -20,7 +20,7 @@ git checkout ourSite
 git branch
    master
    experimental
- * templeCustom 
+ * ourSite 
 ```
 Then do your customizations and commit the changes - 
 
