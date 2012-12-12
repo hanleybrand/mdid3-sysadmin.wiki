@@ -7,7 +7,7 @@ The Madison Digital Image Database is a freely distributed, open source web appl
 * Official Repository: https://github.com/cit-jmu/rooibos/tree/experimental
 * MDID3 Mailing List: https://listserv.jmu.edu/cgi-bin/wa?SUBED1=mdidusers-l&A=1
 
-Please join the list and introduce yourself if you end up checking out MDID3. 
+Please join the list and introduce yourself if you end up working with MDID3. 
 
 ## Technical Overview
 
@@ -43,7 +43,7 @@ To install the software dependencies required for mdid3 to run, use the system-s
 <td  align="center" valign="middle"><a href="https://help.ubuntu.com/community/AptGet/Howto">apt-get</a> </td>
 <td  align="center" valign="middle" bgcolor="#efefef">Redhat - <a href="http://www.ibm.com/developerworks/linux/library/l-lpic1-v3-102-5/">yum</a> <a href="https://access.redhat.com/knowledge/docs/en-US/Red_Hat_Enterprise_Linux/5/html/Deployment_Guide/c1-yum.html">rhel 5</a> | <a href="https://access.redhat.com/knowledge/docs/en-US/Red_Hat_Enterprise_Linux/6/html/Deployment_Guide/ch-yum.html">rhel 6</a> </td>
 <td  align="center" valign="middle"> <a href="http://mxcl.github.com/homebrew/">homebrew</a> <br/>download installers &amp; compile source</td>
-<td  align="center" valign="middle" bgcolor="#efefef" style="background-color: #efefef;">None (true? any dissent?).<br/>Download installers or executables.</td>
+<td  align="center" valign="middle" bgcolor="#efefef">None (true? any dissent?).<br/>Download installers or executables.</td>
 </tr>
 </table>
 
