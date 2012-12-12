@@ -59,20 +59,18 @@ Apt and Yum generally need to be run via sudo, but the Mac OS X package manager 
 <th width=33% align="center" valign="middle">apt (Ubuntu)</th>
 <th width=33% align="center" valign="middle" bgcolor="#efefef">yum (Red Hat)</th>
 <th width=33% align="center" valign="middle" >homebrew (Mac OS X)</th>
-
 </tr>
 <tr>
 <td  align="center" valign="middle"><pre><code>sudo apt-get install packageX</code></pre></td>
-
 <td  align="center" valign="middle" bgcolor="#efefef"><pre><code>sudo yum install packageX</code></pre>
 </td>
 <td  align="center" valign="middle"> 
 <pre><code>brew install packageX</code></pre>
 </td>
-
 </tr>
 </table>
 
+Optionally, package managers can be given a list of packages, and be told to say "yes" to every question, and the human being installing the software can do something important, like drink coffee. A copy/paste-able single command will be presented at the bottom of the matrix. 
 
 <table width=100%>
 <tr>
