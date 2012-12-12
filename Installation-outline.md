@@ -3,11 +3,9 @@
 
 The Madison Digital Image Database is a freely distributed, open source web application developed at James Madison University. MDID is a digital media management system with sophisticated tools for discovering, aggregating, and presenting digital media in a wide variety of learning spaces.
 
-MDID3 Website: http://mdid.org
-
-Official Repository: https://github.com/cit-jmu/rooibos/tree/experimental
-
-MDID3 Mailing List: https://listserv.jmu.edu/cgi-bin/wa?SUBED1=mdidusers-l&A=1
+* MDID3 Website: http://mdid.org
+* Official Repository: https://github.com/cit-jmu/rooibos/tree/experimental
+* MDID3 Mailing List: https://listserv.jmu.edu/cgi-bin/wa?SUBED1=mdidusers-l&A=1
 
 Please join the list and introduce yourself if you end up checking out MDID3. 
 
