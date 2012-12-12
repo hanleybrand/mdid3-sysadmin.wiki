@@ -22,24 +22,6 @@ MDID3 is a [django web application](https://docs.djangoproject.com/) that requir
 
 * * * * *
 
-## Software package installation
-
-### Install Git (non-optional)
-
-<table width=100%>
-<tr>
-<th width=25%>Ubuntu</th>
-<th width=25%>Red Hat</th>
-<th width=25%>Mac OS X</th>
-<th width=25%>Windows 2008 or other</th>
-</tr>
-<tr>
-<td><pre><code>sudo apt-get install git-core</code></pre></td>
-<td><pre><code>sudo yum install git-core</code></pre></td>
-<td><a href="http://mac.github.com">Github for Mac</a></td>
-<td><a href="http://windows.github.com">Github for Windows</a></td>
-</tr>
-</table>
 
 
 ## Install Dependencies
@@ -66,6 +48,29 @@ The exception in quite a few cases is Red Hat Enterprise Linux, where it is bett
 <td>None (true? any dissent?).<br/>Download installers or executables.</td>
 </tr>
 </table>
+
+
+## Software package installation
+
+### Install Git (non-optional)
+
+<table width=100%>
+<tr>
+<td width=16% align="center" valign="middle" bgcolor="#efefef">&nbsp;</td>
+<th width=21%>Ubuntu</th>
+<th width=21% bgcolor="#efefef">Red Hat</th>
+<th width=21%>Mac OS X</th>
+<th width=21% bgcolor="#efefef">Windows 2008 or other</th>
+</tr>
+<tr>
+<th bgcolor="#efefef">git</th>
+<td align="center" valign="middle"><pre><code>sudo apt-get install git-core</code></pre></td>
+<td align="center" valign="middle" bgcolor="#efefef"><pre><code>sudo yum install git-core</code></pre></td>
+<td align="center" valign="middle"><a href="http://mac.github.com">Github for Mac</a></td>
+<td align="center" valign="middle" bgcolor="#efefef"><a href="http://windows.github.com">Github for Windows</a></td>
+</tr>
+</table>
+
 
 
 ### Update installation
