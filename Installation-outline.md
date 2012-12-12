@@ -1,4 +1,3 @@
-
 &nbsp;
 # Introduction
 
@@ -32,13 +31,13 @@ MDID3 is a [django 1.2.x web application](https://docs.djangoproject.com/en/1.2/
 <td>Ubuntu</td>
 <td><pre><code>sudo apt-get install git-core</code></pre></td>
 <td>Mac OS X</td>
-<td>Github for Mac</td>
+<td>[Github for Mac](http://mac.github.com)</td>
 </tr>
 <tr>
 <td>Red Hat</td>
 <td><pre><code>sudo yum install git-core</code></pre></td>
-<td>Windows 2008</td>
-<td>Github for Windows</td>
+<td>Windows 2008 or other</td>
+<td>[Github for Windows](http://windows.github.com)</td>
 </tr>
 </table>
 
