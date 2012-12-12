@@ -29,8 +29,7 @@ MDID3 is a [django web application](https://docs.djangoproject.com/) that requir
 
 ### Management systems
 
-To install the software dependencies required for mdid3 to run, use the methods below. Many of the python libraries can be installed with ```pip install``` [after pip is installed] (http://www.pip-installer.org/en/latest/installing.html) or via easy_install (do your self a favor and install pip).  
-The exception in quite a few cases is Red Hat Enterprise Linux, where it is better to use yum to install many python libraries. 
+To install the software dependencies required for mdid3 to run, use the system-specific methods listed below. 
 
 **Package Management System/Command**
 
@@ -52,10 +51,9 @@ The exception in quite a few cases is Red Hat Enterprise Linux, where it is bett
 </tr>
 </table>
 
-
 ## Software package installation
 
-### Install Git (non-optional)
+Below is a matrix of the software dependencies required for mdid3 to run correctly.  In general, software installed via a package manager like apt or yum will be displayed as ```package-name``` whereas a downloadable installer, binary or downloadable source will be a [text link](#)
 
 <table width=100%>
 <tr>
@@ -83,6 +81,9 @@ The exception in quite a few cases is Red Hat Enterprise Linux, where it is bett
 
 
 Install python packages using PIP
+
+Many of the python libraries can be installed with ```pip install``` [after pip is installed] (http://www.pip-installer.org/en/latest/installing.html) or via easy_install (do your self a favor and install pip).  
+The exception in quite a few cases is Red Hat Enterprise Linux, where it is better to use yum to install many python libraries. 
 
     sudo pip install mysql-python pyodbc pil python-dateutil flickrapi werkzeug reportlab
 
