@@ -8,6 +8,8 @@ http://gitready.com/
 
 http://help.github.com/git-cheat-sheets/
 
+[A few of my Git tricks, tips and workflows](http://nuclearsquid.com/writings/git-tricks-tips-workflows/)  
+
 ## General Linux Help
 
 http://www.mkyong.com/linux/how-to-find-a-file-in-linux/
