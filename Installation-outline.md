@@ -184,10 +184,12 @@ Create the directory where MDID3 will be installed as root, and then chown it to
 ### Git MDID3!
   
 > ```su mdid``` -- this is optional - you could also continue as root or yourself, and then 
+
     git clone git://github.com/cit-jmu/rooibos.git mdid 
     git remote add rooibos git://github.com/cit-jmu/rooibos.git   
     git fetch rooibos   
     git merge rooibos/master
+
 > ```sudo chown -R mdid:staff /var/local/mdid/*``` # this is only necessary if you didn't su to the mdid account before downloading the mdid3 files.
 
 
