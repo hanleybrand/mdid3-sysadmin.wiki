@@ -1,6 +1,8 @@
 &nbsp;
 # Introduction
 
+> **Note**: This page is a work in progress - ask on the list if a step doesn't make sense
+
 The Madison Digital Image Database is a freely distributed, open source web application developed at James Madison University. MDID is a digital media management system with sophisticated tools for discovering, aggregating, and presenting digital media in a wide variety of learning spaces.
 
 * MDID3 Website: http://mdid.org
@@ -166,15 +168,17 @@ _Important:_ **Log out of the command line and log back in**
 ### Download and Install MDID3
 --------------------------
 
-Create the directory where MDID3 will be installed
+Create the directory where MDID3 will be installed as root, and then chown it to the account that will run the web app processes
 
     sudo mkdir /var/local/mdid
-    sudo chown mdid /var/local/mdid
+    sudo chown mdid:mdid /var/local/mdid
     sudo chmod 775 /var/local/mdid
+    cd ..
 
 
 ### Git MDID3!
   
+    git clone git://github.com/cit-jmu/rooibos.git mdid 
     git remote add rooibos git://github.com/cit-jmu/rooibos.git   
     git fetch rooibos   
     git merge rooibos/master
