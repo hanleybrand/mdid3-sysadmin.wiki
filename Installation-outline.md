@@ -18,7 +18,7 @@ MDID3 is a [django 1.2.x web application](https://docs.djangoproject.com/en/1.2/
 * a [Apache Solr](http://lucene.apache.org/solr/) server for search
 * a memory object caching server like [memcached](http://memcached.org) or [Couchbase Server](http://www.couchbase.com/couchbase-server/overview)
 * a database server - all known installations are currently based in [mySQL](http://www.mysql.com/downloads/mysql/) or MS SQL Server, but Postgress should theoretically work - let us know, won't you?  
-
+* [django 1.2.3](https://docs.djangoproject.com/en/1.2/) is the most used, but 1.2.7 looks stable. It is possible that it is fully compatible with Django 1.4, but that is based solely on [this repo's commit notes](https://github.com/jcarbaugh/rooibos/commit/f80aca5c9614439735a9c7e93115bdaaff26c396)
 
 * * * * *
 
