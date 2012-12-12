@@ -11,7 +11,7 @@ Please join the list and introduce yourself if you end up checking out MDID3.
 
 ## Technical Overview
 
-MDID3 is a [django 1.2.x web application](https://docs.djangoproject.com/en/1.2/) that requires at minimum to run:
+MDID3 is a [django web application](https://docs.djangoproject.com/) that requires at minimum to run:
 
 * a web server capable of serving WSGI applications, either using [mod_wsgi](http://code.google.com/p/modwsgi/) with [Apache HTTP Server](http://httpd.apache.org) or other alternative that works similarly (e.g.[uWSGI ](https://github.com/unbit/uwsgi-docs#readme) & [nginx](http://wiki.nginx.org/Main)) or [Microsoft IIS](http://www.iis.net) with [pyisapie](http://sourceforge.net/apps/trac/pyisapie)
     * the webserver needs to be able to run python as a daemon for worker processes like image processing, data import, etc.
