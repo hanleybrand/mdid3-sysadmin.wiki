@@ -22,9 +22,8 @@ MDID3 is a [django web application](https://docs.djangoproject.com/) that requir
 * a database server - all known installations are currently based in [mySQL](http://www.mysql.com/downloads/mysql/) or MS SQL Server, but Postgress should theoretically work - let us know, won't you?  
 * [django 1.2.3](https://docs.djangoproject.com/en/1.2/) is the most used, but 1.2.7 looks stable. It is possible that it is fully compatible with Django 1.4, but that is based solely on [this repo's commit notes](https://github.com/jcarbaugh/rooibos/commit/f80aca5c9614439735a9c7e93115bdaaff26c396)
 
-* * * * *
 
-
+# Software Installation
 
 ## Install Dependencies
 
@@ -134,9 +133,15 @@ Links to the latest version for most platforms covered in this guide can be foun
 
 Installation on RHEL 5 & 6 can follow this guide if a yum package is not available for your specific version & architecture:  http://ffmpeg.org/trac/ffmpeg/wiki/CentosCompilationGuide
 
+### Open Office
+
+TBD (for PPT import and export)
 
 
-* * * * *
+
+# Configuration
+
+As might be expected for a web application as complex and flexible as mdid3, a number of configuration steps are required to get going. 
 
 ## Setup user accounts
 
@@ -178,11 +183,12 @@ Create the directory where MDID3 will be installed as root, and then chown it to
 
 ### Git MDID3!
   
+> ```su mdid``` -- this is optional - you could also continue as root or yourself, and then 
     git clone git://github.com/cit-jmu/rooibos.git mdid 
     git remote add rooibos git://github.com/cit-jmu/rooibos.git   
     git fetch rooibos   
     git merge rooibos/master
-    sudo chown -R mdid:staff /var/local/mdid/*
+> ```sudo chown -R mdid:staff /var/local/mdid/*``` # this is only necessary if you didn't su to the mdid account before downloading the mdid3 files.
 
 
 
