@@ -86,7 +86,7 @@ Optionally, package managers can be given a list of packages, and be told to say
 <td align="center" valign="middle">installed</td>
 <td align="center" valign="middle" bgcolor="#efefef"><pre><code>python26</code></pre></td>
 <td align="center" valign="middle"><a href="http://mac.github.com">installed</a></td>
-<td align="center" valign="middle" bgcolor="#efefef">Python 2.7.3 (<a href="http://www.python.org/ftp/python/2.7.3/python-2.7.3.msi">32-bit</a>) | (<a href="http://www.python.org/ftp/python/2.7.3/python-2.7.3.amd64.msi">64-bit</a>)</td>
+<td align="center" valign="middle" bgcolor="#efefef">Python 2.7.3 <br>(<a href="http://www.python.org/ftp/python/2.7.3/python-2.7.3.msi">32-bit</a>) | (<a href="http://www.python.org/ftp/python/2.7.3/python-2.7.3.amd64.msi">64-bit</a>)</td>
 </tr>
 
 <th bgcolor="#efefef">git</th>
