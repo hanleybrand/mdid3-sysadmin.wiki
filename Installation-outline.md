@@ -1,5 +1,4 @@
 
-
 &nbsp;
 # Introduction
 
@@ -49,10 +48,15 @@ MDID3 is a [django 1.2.x web application](https://docs.djangoproject.com/en/1.2/
 
 ### Management systems
 
-> Ubuntu - apt-get
-> Redhat - yum
-> Windows - download executables
-> Mac OS X - homebrew / macports / download & compile source
+To install the software dependencies required for mdid3 to run, use the methods below. Many of the python libraries can be installed with ```pip install``` [after pip is installed] (http://www.pip-installer.org/en/latest/installing.html) or via easy_install (do your self a favor and install pip).  
+The exception in quite a few cases is Red Hat Enterprise Linux, where it is better to use yum to install many python libraries. 
+
+**Package Management System/Command**
+
+> Ubuntu - [apt-get](https://help.ubuntu.com/community/AptGet/Howto)
+> Redhat - [yum] [rhel 5](https://access.redhat.com/knowledge/docs/en-US/Red_Hat_Enterprise_Linux/5/html/Deployment_Guide/c1-yum.html) | [rhel 6](https://access.redhat.com/knowledge/docs/en-US/Red_Hat_Enterprise_Linux/6/html/Deployment_Guide/ch-yum.html)
+> Windows - None (true? any dissent?).  Download installers or executables. 
+> Mac OS X - [homebrew](http://mxcl.github.com/homebrew/) / [macports](http://www.macports.org) / download & compile source
 
 
 ### Update installation
