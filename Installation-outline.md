@@ -28,15 +28,15 @@ MDID3 is a [django 1.2.x web application](https://docs.djangoproject.com/en/1.2/
 
 <table>
 <tr>
-<td>Ubuntu</td>
+<th>Ubuntu</th>
 <td><pre><code>sudo apt-get install git-core</code></pre></td>
-<td>Mac OS X</td>
+<th>Mac OS X</th>
 <td><a href="http://mac.github.com">Github for Mac</a></td>
 </tr>
 <tr>
-<td>Red Hat</td>
+<th>Red Hat</th>
 <td><pre><code>sudo yum install git-core</code></pre></td>
-<td>Windows 2008 or other</td>
+<th>Windows 2008 or other</th>
 <td><a href="http://windows.github.com">Github for Windows</a></td>
 </tr>
 </table>
