@@ -56,10 +56,10 @@ The exception in quite a few cases is Red Hat Enterprise Linux, where it is bett
 
 <table width=100%>
 <tr>
-<th>Ubuntu</th>
-<th>Red Hat</th>
-<th>Mac OS X</th>
-<th>Windows 2008 or other</th>
+<th width=25%>Ubuntu</th>
+<th width=25%>Red Hat</th>
+<th width=25%>Mac OS X</th>
+<th width=25%>Windows 2008 or other</th>
 </tr>
 <tr>
 <td><a href="https://help.ubuntu.com/community/AptGet/Howto">apt-get</a> <</td>
