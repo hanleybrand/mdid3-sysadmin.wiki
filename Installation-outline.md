@@ -52,9 +52,27 @@ The exception in quite a few cases is Red Hat Enterprise Linux, where it is bett
 
 **Package Management System/Command**
 
-> Ubuntu - [apt-get](https://help.ubuntu.com/community/AptGet/Howto)
-> Redhat - [yum] [rhel 5](https://access.redhat.com/knowledge/docs/en-US/Red_Hat_Enterprise_Linux/5/html/Deployment_Guide/c1-yum.html) | [rhel 6](https://access.redhat.com/knowledge/docs/en-US/Red_Hat_Enterprise_Linux/6/html/Deployment_Guide/ch-yum.html)
+<table>
+<tr>
+<th>Ubuntu</th>
+<th>Red Hat</th>
+<th>Mac OS X</th>
+<th>Windows 2008 or other</th>
+</tr>
+<tr>
+<td></td>
+<td> </td>
+<td> </td>
+<td> </td>
+</tr>
+</table>
+
+> [apt-get](https://help.ubuntu.com/community/AptGet/Howto) 
+
+> Redhat - [yum](http://www.ibm.com/developerworks/linux/library/l-lpic1-v3-102-5/) [rhel 5](https://access.redhat.com/knowledge/docs/en-US/Red_Hat_Enterprise_Linux/5/html/Deployment_Guide/c1-yum.html) | [rhel 6](https://access.redhat.com/knowledge/docs/en-US/Red_Hat_Enterprise_Linux/6/html/Deployment_Guide/ch-yum.html)
+
 > Windows - None (true? any dissent?).  Download installers or executables. 
+
 > Mac OS X - [homebrew](http://mxcl.github.com/homebrew/) / [macports](http://www.macports.org) / download & compile source
 
 
