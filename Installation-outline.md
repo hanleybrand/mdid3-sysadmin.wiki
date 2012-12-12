@@ -62,8 +62,8 @@ The exception in quite a few cases is Red Hat Enterprise Linux, where it is bett
 <tr>
 <td><a href="https://help.ubuntu.com/community/AptGet/Howto">apt-get</a> <</td>
 <td>Redhat - <a href="http://www.ibm.com/developerworks/linux/library/l-lpic1-v3-102-5/">yum</a> <a href="https://access.redhat.com/knowledge/docs/en-US/Red_Hat_Enterprise_Linux/5/html/Deployment_Guide/c1-yum.html">rhel 5</a> | <a href="https://access.redhat.com/knowledge/docs/en-US/Red_Hat_Enterprise_Linux/6/html/Deployment_Guide/ch-yum.html">rhel 6</a> </td>
-<td> <a href="http://mxcl.github.com/homebrew/">homebrew</a> / <a href="http://www.macports.org">macports</a> / download installers &amp; compile source</td>
-<td>None (true? any dissent?).  Download installers or executables.</td>
+<td> <a href="http://mxcl.github.com/homebrew/">homebrew</a> | <a href="http://www.macports.org">macports</a> <br/>download installers &amp; compile source</td>
+<td>None (true? any dissent?).<br/>Download installers or executables.</td>
 </tr>
 </table>
 
