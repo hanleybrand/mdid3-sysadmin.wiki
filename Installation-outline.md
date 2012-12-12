@@ -84,7 +84,28 @@ The exception in quite a few cases is Red Hat Enterprise Linux, where it is bett
 
 Install python packages using PIP
 
-    sudo easy_install pyodbc mysql-python pil python-dateutil flickrapi werkzeug reportlab
+    sudo pip install mysql-python pyodbc pil python-dateutil flickrapi werkzeug reportlab
+
+
+## Optional Installs
+
+### FFMPEG_EXECUTABLE for audio/video file support
+
+> mdid3 uses [ffmpeg](http://ffmpeg.org) to process audio & video media files. The current repo includes a windows installer, although a newer version may be available. Other platforms have to install the software and edit settings_local.py in order for a/v files to be processed.
+
+The setting in [settings.py](https://github.com/cit-jmu/rooibos/blob/experimental/rooibos/settings.py) is: 
+
+    FFMPEG_EXECUTABLE = os.path.join(install_dir, 'dist', 'windows', 'ffmpeg', 'bin', 'ffmpeg.exe')
+
+which won't work on linux installations, naturally.  
+
+Linux admins should install ffmpeg if it isn't installed and add the correct path (get with `which ffmpeg`) to settings_local.py, for example on RHEL/Centos:
+
+    FFMPEG_EXECUTABLE = '/usr/local/bin/ffmpeg'
+
+Links to the latest version for most platforms covered in this guide can be found at http://ffmpeg.org/download.html 
+
+Installation on RHEL 5 & 6 can follow this guide if a yum package is not available for your specific version & architecture:  http://ffmpeg.org/trac/ffmpeg/wiki/CentosCompilationGuide
 
 
 
