@@ -136,13 +136,11 @@ own behalf)
 > before exiting )
 
 
-### Log out of the command line and log back in
+_Important:_ **Log out of the command line and log back in**
 
 
-
-Download and Install MDID3
+### Download and Install MDID3
 --------------------------
-
 
 Create the directory where MDID3 will be installed
 
@@ -151,9 +149,8 @@ Create the directory where MDID3 will be installed
     sudo chmod 775 /var/local/mdid
 
 
-Git MDID3!
-
-    cd /var/local/mdid  git init   
+### Git MDID3!
+  
     git remote add rooibos git://github.com/cit-jmu/rooibos.git   
     git fetch rooibos   
     git merge rooibos/master
@@ -161,7 +158,7 @@ Git MDID3!
 
 
 
-This step may not be necessary
+This step may be necessary if you execute git via root in your mdid3 directories.
 
     sudo chown -R mdid:staff /var/local/mdid/*
 
