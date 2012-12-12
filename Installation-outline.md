@@ -29,7 +29,7 @@ MDID3 is a [django web application](https://docs.djangoproject.com/) that requir
 
 ### Management systems
 
-To install the software dependencies required for mdid3 to run, use the system-specific methods listed below. 
+To install the software dependencies required for mdid3 to run, use the system-specific methods listed below. Experienced developers or system admins may take issue with details below - in many cases the way described is not "the only way" but rather "a way" - in some cases it's the simplest way. Feedback and alternative procedures are welcome, please feel free to submit them.
 
 **Package Management System/Command**
 
