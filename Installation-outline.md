@@ -26,12 +26,12 @@ MDID3 is a [django 1.2.x web application](https://docs.djangoproject.com/en/1.2/
 
 ### Install Git (non-optional)
 
-<table>
+<table width=100%>
 <tr>
-<th>Ubuntu</th>
-<th>Red Hat</th>
-<th>Mac OS X</th>
-<th>Windows 2008 or other</th>
+<th width=25%>Ubuntu</th>
+<th width=25%>Red Hat</th>
+<th width=25%>Mac OS X</th>
+<th width=25%>Windows 2008 or other</th>
 </tr>
 <tr>
 <td><pre><code>sudo apt-get install git-core</code></pre></td>
