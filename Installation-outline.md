@@ -25,11 +25,10 @@ MDID3 is a [django web application](https://docs.djangoproject.com/) that requir
 
 
 ## Install Dependencies
------------------------------------
 
 ### Management systems
 
-To install the software dependencies required for mdid3 to run, use the system-specific methods listed below. Experienced developers or system admins may take issue with details below - in many cases the way described is not "the only way" but rather "a way" - in some cases it's the simplest way. Feedback and alternative procedures are welcome, please feel free to submit them.
+To install the software dependencies required for mdid3 to run, use the system-specific methods listed below. Experienced developers or system admins may take issue with some details - in many cases the way described is not "the only way" but rather "just a way" - in some cases it's aiming to be describe simplest way. Feedback and alternative procedures are welcome, please feel free to submit them.
 
 **Package Management System/Command**
 
@@ -42,9 +41,7 @@ To install the software dependencies required for mdid3 to run, use the system-s
 </tr>
 <tr>
 <td  align="center" valign="middle"><a href="https://help.ubuntu.com/community/AptGet/Howto">apt-get</a> </td>
-
 <td  align="center" valign="middle" bgcolor="#efefef">Redhat - <a href="http://www.ibm.com/developerworks/linux/library/l-lpic1-v3-102-5/">yum</a> <a href="https://access.redhat.com/knowledge/docs/en-US/Red_Hat_Enterprise_Linux/5/html/Deployment_Guide/c1-yum.html">rhel 5</a> | <a href="https://access.redhat.com/knowledge/docs/en-US/Red_Hat_Enterprise_Linux/6/html/Deployment_Guide/ch-yum.html">rhel 6</a> </td>
-
 <td  align="center" valign="middle"> <a href="http://mxcl.github.com/homebrew/">homebrew</a> | <a href="http://www.macports.org">macports</a> <br/>download installers &amp; compile source</td>
 
 <td  align="center" valign="middle" bgcolor="#efefef">None (true? any dissent?).<br/>Download installers or executables.</td>
@@ -54,6 +51,28 @@ To install the software dependencies required for mdid3 to run, use the system-s
 ## Software package installation
 
 Below is a matrix of the software dependencies required for mdid3 to run correctly.  In general, software installed via a package manager like apt or yum will be displayed as ```package-name``` whereas a downloadable installer, binary or downloadable source will be a [text link](#)
+
+Apt and Yum generally need to be run via sudo, but the Mac OS X package manager homebrew is designed specifically to **not** use sudo (assumedly because the normative mac user account has installation privileges). So to install ```packageX```, use the commands:
+
+<table width=99%>
+<tr>
+<th width=33% align="center" valign="middle">apt (Ubuntu)</th>
+<th width=33% align="center" valign="middle" bgcolor="#efefef">yum (Red Hat)</th>
+<th width=33% align="center" valign="middle" >homebrew (Mac OS X)</th>
+
+</tr>
+<tr>
+<td  align="center" valign="middle"><pre><code>sudo apt-get install packageX</code></pre></td>
+
+<td  align="center" valign="middle" bgcolor="#efefef"><pre><code>sudo yum install packageX</code></pre>
+</td>
+<td  align="center" valign="middle"> 
+<pre><code>brew install packageX</code></pre>
+</td>
+
+</tr>
+</table>
+
 
 <table width=100%>
 <tr>
