@@ -82,8 +82,8 @@ Optionally, package managers can be given a list of packages, and be told to say
 </tr>
 <tr>
 <th bgcolor="#efefef">git</th>
-<td align="center" valign="middle"><pre><code>sudo apt-get install git-core</code></pre></td>
-<td align="center" valign="middle" bgcolor="#efefef"><pre><code>sudo yum install git-core</code></pre></td>
+<td align="center" valign="middle"><pre><code> git-core</code></pre></td>
+<td align="center" valign="middle" bgcolor="#efefef"><pre><code>git-core</code></pre></td>
 <td align="center" valign="middle"><a href="http://mac.github.com">Github for Mac</a></td>
 <td align="center" valign="middle" bgcolor="#efefef"><a href="http://windows.github.com">Github for Windows</a></td>
 </tr>
