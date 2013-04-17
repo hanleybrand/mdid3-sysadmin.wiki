@@ -31,11 +31,6 @@ Now this should work:
 
     python -c 'import gfx'
 
-or
-
-   python26 -c 'import gfx'  
-
-
 # Linux 
 
 ## FFMPEG_EXECUTABLE for audio video support
