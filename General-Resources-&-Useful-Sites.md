@@ -2,7 +2,7 @@
 
 <h2 id="Learning_Python" name="Learning_Python">Learning Python</h2>
 <h3 id="Free_E-books">Free E-books</h3>
-<p><a class="external" href="http://www.diveintopython.net/toc/index.html">Dive Into Python</a> is considered to be one of the best free introductions available, although it was last updated in 2004. Nevertheless, It provides good coverage on all the language basics, and common tasks such as web requests and file operations. For more advanced topics, <a class="external" href="http://gnosis.cx/TPiP/">Text Processing In Python</a> is an excellent reference and tutorial.</p>
+<p><a class="external" href="http://www.diveintopython.net/toc/index.html">Dive Into Python</a> is considered to be one of the best free introductions available, although it was last updated in 2004. </p>
 <p>Other free ebooks and online sources include:</p>
 <ul style="margin-left: 40px; ">
   <li>The <a class="external" href="http://docs.python.org/tutorial/index.html" title="http://docs.python.org/tutorial/index.html">Python Tutorial</a> at <a href="http://docs.python.org" title="http://docs.python.org">docs.python.org</a></li>
