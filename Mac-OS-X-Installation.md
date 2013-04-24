@@ -35,5 +35,36 @@ Make sure the following is in your ~/.bash_profile file (```nano ~/.bash_profile
     # this gives a short command that activates the venv for working on mdid3
     alias m3py='source ~/.virtualenvs/mdid3/bin/activate'
 
+ctrl-x and the y to save and then back in the terminal type:
 
-    
+    source ~/.bash_profile
+    m3py
+
+and your shell should be like this:
+
+    (mdid3) [whatevr]$: 
+
+The leading bit in parentheseis tells you which python virtualenv is currently active. You can get out of that virtualenv by either typing ```deactivate``` or closing the terminal window. 
+
+With many python projects, you're ready to go -- but MDID3 is particularly sophisticated, and like a sophisticated person it has sophisticated needs. So let's make sure those are done before we go full pythonic. 
+
+## Installing everything ```pip``` can't handle
+
+### Memcached (Couchbase)
+
+Let's hit the easiest one first - install Couchbase Community
+
+1. Download Couchbase Community from http://www.couchbase.com/download
+1. Install it like a normal Mac app (it's a double-clickable .app that goes in /Applications)
+1. Double-click it to set it up. You can quit it when you're not working on mdid and just double click it again when you start working again. Refer to the [setup docs](http://www.couchbase.com/docs/couchbase-manual-2.0/couchbase-getting-started-setup.html) as needed
+ 
+Couchbase install notes (dev box only, not good for production servers)
+
+1. Write down the login/pass you set -- it's a pain to change/recover
+1. Make a new cluster 
+1. Don't install any sample buckets
+1. Create a new Default bucket with the following settings: 
+    1. Bucket Type: Memcached
+    1. Memory: I set it to 256mb (for local dev) and haven't had a problem. If you're going to load a large db you might want to do 1024mb. See [the official docs on ram sizing](http://www.couchbase.com/docs/couchbase-manual-2.0/couchbase-bestpractice-sizing-ram.html) for more info. 
+    1. Uncheck "Enable Replicas"
+    1. Flush you might as well enable, but I've never used it. 
