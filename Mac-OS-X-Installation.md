@@ -101,6 +101,11 @@ Additional notes:
 
 * http://mysql-python.blogspot.com/2012/11/is-mysqldb-hard-to-install.html
 
+### python-ldap
+
+Follow this guide - I'm pretty sure it's correct (only if you're going to need ldap support, of course)
+
+http://projects.skurfer.com/posts/2011/python_ldap_lion/
 
 ## ...and now for something completely dependent
 
