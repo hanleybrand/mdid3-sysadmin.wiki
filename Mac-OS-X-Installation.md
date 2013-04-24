@@ -68,3 +68,51 @@ Couchbase install notes (dev box only, not good for production servers)
     1. Memory: I set it to 256mb (for local dev) and haven't had a problem. If you're going to load a large db you might want to do 1024mb. See [the official docs on ram sizing](http://www.couchbase.com/docs/couchbase-manual-2.0/couchbase-bestpractice-sizing-ram.html) for more info. 
     1. Uncheck "Enable Replicas"
     1. Flush you might as well enable, but I've never used it. 
+
+### MySQL
+
+At the risk of being rude/assumptive, I probably don't have to tell you how to do this. If I'm in error, accept my apologies and these links:
+
+* [Download mysql community edition](http://dev.mysql.com/downloads/mysql/)
+* [Installing MySQL on Mac OS X (official docs)](http://dev.mysql.com/doc/refman/5.7/en/macosx-installation.html)
+* http://www.djangoapp.com/blog/2011/07/25/django-installation-on-mac-os-x-lion/'
+
+
+## Miscellaneous pesky stuff
+
+There's some thing that don't work as well as everyone would like. 
+
+### mysql-python 
+
+```pip install mysql-python``` doesn't seem to always work. 
+
+Try this:
+
+    pip install -Iv http://sourceforge.net/projects/mysql-python/files/latest/download?source=files
+
+You may have to add
+
+    export PATH=$PATH:/usr/local/mysql/bin
+
+to your ~/.bash_profile
+
+
+Additional notes:
+
+* http://mysql-python.blogspot.com/2012/11/is-mysqldb-hard-to-install.html
+
+
+## ...and now for something completely dependent
+
+Finish off with this: 
+
+pip install python-dateutil MySQL-python pyodbc==3.0.6 Django==1.2.3
+django-extensions==0.9
+django-debug-toolbar==0.9.4
+python-ldap==2.4.10
+python-memcached==1.48 
+PIL==1.1.7
+flickrapi==1.4.2
+reportlab==2.5
+Werkzeug==0.8.3
+
