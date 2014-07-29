@@ -134,12 +134,12 @@ Features for Curators
 <tr>
   <th><a href="http://mdid.org/mdidwiki/index.php?title=Remote_Collections" title="Remote Collections">Remote Collections</a> (e.g. collections at other institutions mirrored locally)</th>
   <td align="center">Yes</td>
-  <td align="center">No</td>
+  <td align="center">Yes(?)</td>
 </tr>
 <tr>
   <th>Image Moderation</th>
   <td align="center">Yes</td>
-  <td align="center">Yes?</td>
+  <td align="center">No(?)</td>
 </tr>
 <tr>
   <th>&nbsp;</th>
@@ -149,7 +149,7 @@ Features for Curators
 <tr>
   <th><a href="http://mdid.org/mdidwiki/index.php?title=IPTC_Injection">IPTC Injection</a></th>
   <td align="center"> Yes </td>
-  <td align="center">?</td>
+  <td align="center">No?</td>
 </tr>
 </tbody>
 </table>
