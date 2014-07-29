@@ -142,9 +142,9 @@ Features for Curators
   <td align="center">No(?)</td>
 </tr>
 <tr>
-  <th>&nbsp;</th>
-  <td align="center">&nbsp;</td>
-  <td align="center">&nbsp;</td>
+  <th>Metadata</th>
+  <td align="center">Custom</td>
+  <td align="center">Dublin Core, VRA, Custom Schema</td>
 </tr>
 <tr>
   <th><a href="http://mdid.org/mdidwiki/index.php?title=IPTC_Injection">IPTC Injection</a></th>
