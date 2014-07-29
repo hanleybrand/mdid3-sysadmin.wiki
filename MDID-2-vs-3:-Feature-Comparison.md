@@ -199,15 +199,6 @@ Features for System Administrators and Web Developers
   <td align="center">Yes</td>
   <td align="center">Yes</td>
 </tr>
-<tr>
-  <th>&nbsp;</th>
-  <td align="center">&nbsp;</td>
-  <td align="center">&nbsp;</td>
-</tr>
-<tr>
-  <th><a href="http://mdid.org/mdidwiki/index.php?title=IPTC_Injection">IPTC Injection</a></th>
-  <td align="center"> Yes </td>
-  <td align="center">?</td>
-</tr>
+
 </tbody>
 </table>
