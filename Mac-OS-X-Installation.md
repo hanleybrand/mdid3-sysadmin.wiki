@@ -169,21 +169,21 @@ In terminal:
 
 To add the command ```rabbitmq-server``` to your system, ```nano ~/.bash_profile``` and add the following line somewhere:
 
-source: [Installing on Homebrew](https://www.rabbitmq.com/install-homebrew.html)
-
 ```
 PATH=$PATH:/usr/local/sbin
 ```
 
-## Miscellaneous pesky stuff
+source: [Installing on Homebrew](https://www.rabbitmq.com/install-homebrew.html)
 
-There's some thing that don't work as well as everyone would like. 
+### Miscellaneous pesky stuff
 
-### mysql-python 
+There are some things that don't work as well as everyone would like. 
+
+#### mysql-python 
 
 ```pip install mysql-python``` doesn't seem to always work. 
 
-Try this:
+Try this instead:
 
     pip install -Iv http://sourceforge.net/projects/mysql-python/files/latest/download?source=files
 
@@ -193,12 +193,11 @@ You may have to add
 
 to your ~/.bash_profile
 
-
 Additional notes:
 
 * http://mysql-python.blogspot.com/2012/11/is-mysqldb-hard-to-install.html
 
-### python-ldap
+#### python-ldap (probably not necessary)
 
 Follow this guide - I'm pretty sure it's correct (only if you're going to need ldap support, of course)
 
@@ -211,6 +210,8 @@ To install the rest of the libraries, do this command in the root of the MDID re
     pip install -r requirements.txt
 
 ## Set up the database
+
+Terminal:
 
     nano mdid.sql
 
@@ -229,3 +230,24 @@ and copy/paste this text in
 hit ctrl-o and hit enter to save, and then on the command line type:
 
     mysql -u 'root' -p < mdid.sql
+
+and since we're in the terminal, lets go for broke and start solr
+
+    cd ~/dev/rooibos/solr
+    nohup java -server -Djava.headless=True -jar start.jar
+
+and then finish setting up the database
+
+    cd ../rooibos 
+    python manage.py syncdb --noinput
+    python manage.py createcachetable cache
+
+and then start the workers
+
+    python manage.py runworkers --server &
+
+and then start the mdid development server
+
+   python manage.py runserver
+
+And if everything went correctly, you should be able to navigate to [http://127.0.0.1:8000](http://127.0.0.1:8000) and start using MDID. 
