@@ -123,7 +123,9 @@ In terminal:
 
 To add the command ```rabbitmq-server``` to your system, ```nano ~/.bash_profile``` and add the following line somewhere:
 
- ```PATH=$PATH:/usr/local/sbin```
+```
+PATH=$PATH:/usr/local/sbin
+```
 
 ### Memcached (Couchbase)
 
