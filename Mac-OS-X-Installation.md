@@ -6,9 +6,7 @@ Git is source control, basically a way to save versions of documents so that cha
 
 Download [Github for Mac](https://mac.github.com)
 
-Consider [doing this free tutorial](https://try.github.io/levels/1/challenges/1) to get a sense of what git is (optional)
-
-Consider 
+Consider [doing this free tutorial](https://try.github.io/levels/1/challenges/1) to get a sense of what git is (optional) 
 
 ## Getting python right
 
