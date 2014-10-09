@@ -12,7 +12,7 @@ When you open it for the first time, type the following (don't type the # or any
                        # should make the terminal print /Users/_yourusername
     mkdir dev          # creates a folder (directory) called dev
     cd dev             # changes the current directory to dev
-    mkdir mdid-data    # a place for mdid-data to go - don't make a directory for mdid yet (trust me)
+    mkdir mdid-data    # a place for mdid-data to go
     cd ..              # change directory one level up (back to dev)
 
 ## Brewing
