@@ -15,6 +15,7 @@ When you open it for the first time, type the following (don't type the # or any
     mkdir mdid-data    # a place for mdid-data to go
     cd ..              # change directory one level up (back to dev)
 
+Note: your home directory (/Users/_yourusername) is often referred to with the shorthand ```~/```, which is a working shortcut in the terminal - you can type ```cd ~/dev``` from any directory to change back to the dev directory in your home account. [more...](http://support.apple.com/kb/TA20520?viewlocale=en_US)
 
 ## Brewing
 
@@ -26,15 +27,23 @@ Since we're in the terminal, we might as well set up Homebrew. Mac OS X lacks a 
  
 ## Git the hub
 
-Git is source control, basically a way to save versions of documents so that changes can be tracked (and reverted if necessary). MDID3 is distributed via github, which is sort of like youtube for source code. 
+[Git](http://en.wikipedia.org/wiki/Git_(software)) is a system for source code management.  MDID3 is distributed via [GitHub](http://en.wikipedia.org/wiki/GitHub), which is sort of like youtube for source code. In order to install MDID, you need to at least install git, but if you aren't comfortable with a command line you'll probably be better off using GitHub's app.
 
 1. Download [Github for Mac](https://mac.github.com) and install it
 
     1. Consider [doing this free tutorial](https://try.github.io/levels/1/challenges/1) to get a sense of what git is (optional) 
 
-1. Go to [the official repo](https://github.com/cit-jmu/rooibos) and click the [Clone in Desktop](github-mac://openRepo/https://github.com/cit-jmu/rooibos) link
+### Get the MDID 3 Repo
 
-1. Save the repo somewhere in your home directory, I have a ~/dev directory (i.e. /Users/me/dev) for things like that. Remember where it is. 
+#### Either 
+
+1. Go to [the official repo](https://github.com/cit-jmu/rooibos) in a browser and click the [Clone in Desktop](github-mac://openRepo/https://github.com/cit-jmu/rooibos) link 
+
+1. Save the repo in the ```~/dev``` directory you made in the last step
+
+#### Or if you like the terminal
+
+From your ~/dev 
 
 Ok, take a step back. 
 
