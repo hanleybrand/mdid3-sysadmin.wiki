@@ -48,20 +48,6 @@ You can also keep setting up MDID3...
 
     1. Consider [doing this free tutorial](https://try.github.io/levels/1/challenges/1) to get a sense of what git is (optional) 
 
-### Get the MDID 3 Repo
-
-#### Either 
-
-1. Go to [the official repo](https://github.com/cit-jmu/rooibos) in a browser and click the [Clone in Desktop](github-mac://openRepo/https://github.com/cit-jmu/rooibos) link 
-
-1. Save the repo in the ```~/dev``` directory you made in the last step
-
-#### Or if you like the terminal
-
-    git clone https://github.com/cit-jmu/rooibos.git
-
-Ok, take a step back. 
-
 ## Getting python right
 
 Unless you know better, just follow the [Hitchhiker's Guide To Installing Python on Mac OS X](http://docs.python-guide.org/en/latest/starting/install/osx.html)
@@ -118,6 +104,21 @@ Why?  Because there's really no way around engaging with the source code of MDID
 * [Other thoughts from someone else](http://freepythontips.wordpress.com/2014/10/09/best-python-ides/)
 
 Ok, back to it...
+
+### Get the MDID 3 Repo
+
+#### Either 
+
+1. Go to [the official repo](https://github.com/cit-jmu/rooibos) in a browser and click the [Clone in Desktop](github-mac://openRepo/https://github.com/cit-jmu/rooibos) link 
+
+1. Save the repo in the ```~/dev``` directory you made in the last step
+
+#### Or if you like the terminal
+
+    git clone https://github.com/cit-jmu/rooibos.git
+
+Ok, take a step back. 
+
 
 ## Installing everything ```pip``` can't handle
 
