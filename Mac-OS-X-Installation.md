@@ -248,6 +248,7 @@ and then start the workers
 
 and then start the mdid development server
 
-   python manage.py runserver
+    python manage.py runserver
 
 And if everything went correctly, you should be able to navigate to [http://127.0.0.1:8000](http://127.0.0.1:8000) and start using MDID. 
+
