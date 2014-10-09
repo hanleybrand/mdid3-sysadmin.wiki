@@ -30,6 +30,12 @@ That might take a few minutes, but when it's done, try it out. You can install w
 
     brew install wget
 
+If you previously installed home-brew, it's a good idea to type:
+
+    brew update
+    brew doctor
+    brew upgrade
+
 You can also keep setting up MDID3...
  
 ## Git the hub
@@ -113,20 +119,6 @@ Ok, back to it...
 
 ## Installing everything ```pip``` can't handle
 
-### RabbitMQ
-
-In terminal:
-
-    brew update
-    brew install rabbitmq
-    /usr/local/sbin/rabbitmq-server
-
-To add the command ```rabbitmq-server``` to your system, ```nano ~/.bash_profile``` and add the following line somewhere:
-
-```
-PATH=$PATH:/usr/local/sbin
-```
-
 ### Memcached (Couchbase)
 
 Let's hit the easiest one first - install Couchbase Community
@@ -154,6 +146,21 @@ At the risk of being rude/assumptive, I probably don't have to tell you how to d
 * [Installing MySQL on Mac OS X (official docs)](http://dev.mysql.com/doc/refman/5.7/en/macosx-installation.html)
 * http://www.djangoapp.com/blog/2011/07/25/django-installation-on-mac-os-x-lion/'
 
+You can install 
+
+### RabbitMQ
+
+In terminal:
+
+    brew update
+    brew install rabbitmq
+    /usr/local/sbin/rabbitmq-server
+
+To add the command ```rabbitmq-server``` to your system, ```nano ~/.bash_profile``` and add the following line somewhere:
+
+```
+PATH=$PATH:/usr/local/sbin
+```
 
 ## Miscellaneous pesky stuff
 
@@ -189,3 +196,23 @@ http://projects.skurfer.com/posts/2011/python_ldap_lion/
 To install the rest of the libraries, do this command in the root of the MDID repo: 
 
     pip install -r requirements.txt
+
+## Set up the database
+
+    nano mdid.sql
+
+and copy/paste this text in
+
+        CREATE DATABASE rooibos CHARACTER SET utf8;
+         GRANT ALL PRIVILEGES ON rooibos.* TO rooibos@localhost
+           IDENTIFIED BY 'rooibos';
+         UPDATE mysql.user SET Select_priv='Y',Insert_priv='Y',
+           Update_priv='Y',Delete_priv='Y',Create_priv='Y',
+           Drop_priv='Y',Index_priv='Y',Alter_priv='Y'
+           WHERE Host='localhost' AND User='rooibos';
+         FLUSH PRIVILEGES;
+         \q
+
+hit ctrl-o and hit enter to save, and then on the command line type:
+
+    mysql -u 'root' -p < mdid.sql
