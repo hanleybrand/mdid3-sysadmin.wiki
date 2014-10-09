@@ -145,6 +145,8 @@ Couchbase install notes (dev box only, not good for production servers)
 
 ### MySQL
 
+**_Note: You can use PostgreSQL if you prefer, but if you do you probably already have it installed _**
+
 It's probably best to install via home-brew
 
     brew install mysql
@@ -164,7 +166,6 @@ Stop it like this:
 * [Installing MySQL on Mac OS X (official docs)](http://dev.mysql.com/doc/refman/5.7/en/macosx-installation.html)
 * http://www.djangoapp.com/blog/2011/07/25/django-installation-on-mac-os-x-lion/'
 
-**_Note: You can use PostgreSQL if you prefer, but if you do you probably already have it installed i_**
 
 ### RabbitMQ
 
