@@ -109,7 +109,7 @@ Ok, back to it...
 
 ### Get the MDID 3 Repo
 
-#### Either 
+#### Either use the client
 
 1. Go to [the official repo](https://github.com/cit-jmu/rooibos) in a browser and click the [Clone in Desktop](github-mac://openRepo/https://github.com/cit-jmu/rooibos) link 
 
