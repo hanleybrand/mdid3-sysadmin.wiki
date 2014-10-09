@@ -169,6 +169,8 @@ In terminal:
 
 To add the command ```rabbitmq-server``` to your system, ```nano ~/.bash_profile``` and add the following line somewhere:
 
+source: [Installing on Homebrew](https://www.rabbitmq.com/install-homebrew.html)
+
 ```
 PATH=$PATH:/usr/local/sbin
 ```
