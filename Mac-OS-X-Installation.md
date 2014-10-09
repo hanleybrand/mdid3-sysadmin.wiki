@@ -103,10 +103,11 @@ With many python projects, you're ready to go -- but MDID3 is particularly sophi
 
 Why?  Because there's really no way around engaging with the source code of MDID3 when you are setting it up. Integrated Development Environments (IDEs) do things like display source code with special formatting to make it more understandable (many text editors also do this), and an IDE with Python/Django support will actually evaluate the code and offer (sometimes) helpful hints when things don't work. 
 
-* I make no secret of thinking Pycharm is the best commercial editor
+* I make no secret of thinking [Pycharm](http://www.jetbrains.com/pycharm/) is the best commercial editor
 * [XCode](https://developer.apple.com/xcode/) is free and has some python support
 * If you just want a text editor, at least get [TextWrangler](http://www.barebones.com/products/textwrangler/)
 * Lots of people like [Sublime](http://www.sublimetext.com)
+* [Other thoughts from someone else](http://freepythontips.wordpress.com/2014/10/09/best-python-ides/)
 
 Ok, back to it...
 
