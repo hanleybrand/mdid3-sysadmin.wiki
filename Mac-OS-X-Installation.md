@@ -17,13 +17,20 @@ When you open it for the first time, type the following (don't type the # or any
 
 Note: your home directory (/Users/_yourusername) is often referred to with the shorthand ```~/```, which is a working shortcut in the terminal - you can type ```cd ~/dev``` from any directory to change back to the dev directory in your home account. [more...](http://support.apple.com/kb/TA20520?viewlocale=en_US)
 
+Leave the terminal window open, we'll be coming back...
+
 ## Brewing
 
-Since we're in the terminal, we might as well set up Homebrew. Mac OS X lacks a package manager like other posix operating systems, but luckily there's [homebrew](http://brew.sh). Anything installed by Homebrew will be symlikned to ```/usr/local```
+Mac OS X lacks a package manager like other posix operating systems, but luckily there's [homebrew](http://brew.sh). Anything installed by Homebrew will be symlikned to ```/usr/local```
 
     # install homebrew package manager
     ruby -e "$(curl -fsSL https://raw.github.com/mxcl/homebrew/go)"
 
+That might take a few minutes, but when it's done, try it out. You can install wget, a useful shell command by typing:
+
+    brew install wget
+
+You can also keep setting up MDID3...
  
 ## Git the hub
 
@@ -43,22 +50,9 @@ Since we're in the terminal, we might as well set up Homebrew. Mac OS X lacks a 
 
 #### Or if you like the terminal
 
-From your ~/dev 
+    git clone https://github.com/cit-jmu/rooibos.git
 
 Ok, take a step back. 
-
-## Brewing
-
-Mac OS X lacks a package manager like other posix operating systems, but luckily there's [homebrew](http://brew.sh). Anything installed by Homebrew will be symlikned to ```/usr/local```
-
-    # install homebrew package manager
-    ruby -e "$(curl -fsSL https://raw.github.com/mxcl/homebrew/go)"
-
-That might take a few minutes, but when it's done, try it out. You can install wget, a useful shell command by typing:
-
-    brew install wget
-
-You can also keep setting up MDID3...
 
 ## Getting python right
 
@@ -111,8 +105,24 @@ Why?  Because there's really no way around engaging with the source code of MDID
 
 * I make no secret of thinking Pycharm is the best commercial editor
 * [XCode](https://developer.apple.com/xcode/) is free and has some python support
+* If you just want a text editor, at least get [TextWrangler](http://www.barebones.com/products/textwrangler/)
+* Lots of people like [Sublime](http://www.sublimetext.com)
+
+Ok, back to it...
 
 ## Installing everything ```pip``` can't handle
+
+### RabbitMQ
+
+In terminal:
+
+    brew update
+    brew install rabbitmq
+    /usr/local/sbin/rabbitmq-server
+
+To add the command ```rabbitmq-server``` to your system, ```nano ~/.bash_profile``` and add the following line somewhere:
+
+ ```PATH=$PATH:/usr/local/sbin```
 
 ### Memcached (Couchbase)
 
