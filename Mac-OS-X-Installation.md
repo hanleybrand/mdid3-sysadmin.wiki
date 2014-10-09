@@ -6,11 +6,8 @@ Terminal can be found at /Applications/Utilities/[Terminal.app](http://guides.ma
 
 There's no way to explain terminal in this document, but the link above is to a guide that's pretty good. In general, just type what your told to type and things should work out (The $ sign is the beginning of a new line) 
 
-When you open it for the first time, type the following:
+When you open it for the first time, type the following (don't type the # or anything after it):
 
-
-
-This _  Now type the following (don't type the # or anything after it)
     pwd                # Tells you the current directory
                        # should make the terminal print /Users/_yourusername
     mkdir dev          # creates a folder (directory) called dev
