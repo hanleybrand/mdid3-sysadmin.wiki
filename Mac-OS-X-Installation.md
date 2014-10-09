@@ -1,21 +1,62 @@
 # Setting up a Mac for MDID3 Development 
 
+## Open a terminal
+
+Terminal can be found at /Applications/Utilities/[Terminal.app](http://guides.macrumors.com/Terminal)  If you knew that already and are rolling your eyes, skip to the next step. 
+
+There's no way to explain terminal in this document, but the link above is to a guide that's pretty good. In general, just type what your told to type and things should work out (The $ sign is the beginning of a new line) 
+
+When you open it for the first time, type the following:
+
+
+
+This _  Now type the following (don't type the # or anything after it)
+    pwd                # Tells you the current directory
+                       # should make the terminal print /Users/_yourusername
+    mkdir dev          # creates a folder (directory) called dev
+    cd dev             # changes the current directory to dev
+    mkdir mdid-data    # a place for mdid-data to go - don't make a directory for mdid yet (trust me)
+    cd ..              # change directory one level up (back to dev)
+
+## Brewing
+
+Since we're in the terminal, we might as well set up Homebrew. Mac OS X lacks a package manager like other posix operating systems, but luckily there's [homebrew](http://brew.sh). Anything installed by Homebrew will be symlikned to ```/usr/local```
+
+    # install homebrew package manager
+    ruby -e "$(curl -fsSL https://raw.github.com/mxcl/homebrew/go)"
+ 
 ## Git the hub
 
 Git is source control, basically a way to save versions of documents so that changes can be tracked (and reverted if necessary). MDID3 is distributed via github, which is sort of like youtube for source code. 
 
-Download [Github for Mac](https://mac.github.com)
+1. Download [Github for Mac](https://mac.github.com) and install it
 
-Consider [doing this free tutorial](https://try.github.io/levels/1/challenges/1) to get a sense of what git is (optional) 
+    1. Consider [doing this free tutorial](https://try.github.io/levels/1/challenges/1) to get a sense of what git is (optional) 
+
+1. Go to [the official repo](https://github.com/cit-jmu/rooibos) and click the [Clone in Desktop](github-mac://openRepo/https://github.com/cit-jmu/rooibos) link
+
+1. Save the repo somewhere in your home directory, I have a ~/dev directory (i.e. /Users/me/dev) for things like that. Remember where it is. 
+
+Ok, take a step back. 
+
+## Brewing
+
+Mac OS X lacks a package manager like other posix operating systems, but luckily there's [homebrew](http://brew.sh). Anything installed by Homebrew will be symlikned to ```/usr/local```
+
+    # install homebrew package manager
+    ruby -e "$(curl -fsSL https://raw.github.com/mxcl/homebrew/go)"
+
+That might take a few minutes, but when it's done, try it out. You can install wget, a useful shell command by typing:
+
+    brew install wget
+
+You can also keep setting up MDID3...
 
 ## Getting python right
 
 Unless you know better, just follow the [Hitchhiker's Guide To Installing Python on Mac OS X](http://docs.python-guide.org/en/latest/starting/install/osx.html)
 
 Summary of the guide, all commands in [Terminal.app](http://guides.macrumors.com/Terminal):
-
-    # install homebrew package manager
-    ruby -e "$(curl -fsSL https://raw.github.com/mxcl/homebrew/go)"
     
     # add to your .bash_profile or .bash_rc file
     export PATH=/usr/local/bin:$PATH
@@ -55,6 +96,13 @@ and your shell should be like this:
 The leading bit in parentheseis tells you which python virtualenv is currently active. You can get out of that virtualenv by either typing ```deactivate``` or closing the terminal window. 
 
 With many python projects, you're ready to go -- but MDID3 is particularly sophisticated, and like a sophisticated person it has sophisticated needs. So let's make sure those are done before we go full pythonic. 
+
+## (optional) Install an IDE or a text editor
+
+Why?  Because there's really no way around engaging with the source code of MDID3 when you are setting it up. Integrated Development Environments (IDEs) do things like display source code with special formatting to make it more understandable (many text editors also do this), and an IDE with Python/Django support will actually evaluate the code and offer (sometimes) helpful hints when things don't work. 
+
+* I make no secret of thinking Pycharm is the best commercial editor
+* [XCode](https://developer.apple.com/xcode/) is free and has some python support
 
 ## Installing everything ```pip``` can't handle
 
