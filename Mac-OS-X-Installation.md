@@ -15,12 +15,14 @@ When you open it for the first time, type the following (don't type the # or any
     mkdir mdid-data    # a place for mdid-data to go
     cd ..              # change directory one level up (back to dev)
 
+
 ## Brewing
 
 Since we're in the terminal, we might as well set up Homebrew. Mac OS X lacks a package manager like other posix operating systems, but luckily there's [homebrew](http://brew.sh). Anything installed by Homebrew will be symlikned to ```/usr/local```
 
     # install homebrew package manager
     ruby -e "$(curl -fsSL https://raw.github.com/mxcl/homebrew/go)"
+
  
 ## Git the hub
 
