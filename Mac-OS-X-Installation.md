@@ -1,5 +1,15 @@
 # Setting up a Mac for MDID3 Development 
 
+## Git the hub
+
+Git is source control, basically a way to save versions of documents so that changes can be tracked (and reverted if necessary). MDID3 is distributed via github, which is sort of like youtube for source code. 
+
+Download [Github for Mac](https://mac.github.com)
+
+Consider [doing this free tutorial](https://try.github.io/levels/1/challenges/1) to get a sense of what git is (optional)
+
+Consider 
+
 ## Getting python right
 
 Unless you know better, just follow the [Hitchhiker's Guide To Installing Python on Mac OS X](http://docs.python-guide.org/en/latest/starting/install/osx.html)
