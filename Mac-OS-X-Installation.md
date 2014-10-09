@@ -4,7 +4,9 @@ If you already have a mac set up for developing/hacking, you may wish to note th
 
 ## Open a terminal
 
-Terminal can be found at /Applications/Utilities/[Terminal.app](http://guides.macrumors.com/Terminal)  If you knew that already and are rolling your eyes, skip to the next step. 
+Terminal can be found at /Applications/Utilities/[Terminal.app](http://guides.macrumors.com/Terminal)  
+
+If you knew that already and are rolling your eyes, skip to the next step. 
 
 There's no way to explain terminal in this document, but the link above is to a guide that's pretty good. In general, just type what your told to type and things should work out (The $ sign is the beginning of a new line) 
 
