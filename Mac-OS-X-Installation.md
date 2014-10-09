@@ -231,24 +231,24 @@ hit ctrl-o and hit enter to save, and then on the command line type:
 
     mysql -u 'root' -p < mdid.sql
 
-and since we're in the terminal, lets go for broke and start solr
+and since we're in the terminal, lets go for broke and start solr...
 
     cd ~/dev/rooibos/solr
     nohup java -server -Djava.headless=True -jar start.jar
 
-and then finish setting up the database
+... then finish setting up the database
 
     cd ../rooibos 
     python manage.py syncdb --noinput
     python manage.py createcachetable cache
 
-and then start the workers
+... start the workers
 
     python manage.py runworkers --server &
 
-and then start the mdid development server
+... start the mdid development server
 
     python manage.py runserver
 
-And if everything went correctly, you should be able to navigate to [http://127.0.0.1:8000](http://127.0.0.1:8000) and start using MDID. 
+If everything went correctly, you should be able to navigate to [http://127.0.0.1:8000](http://127.0.0.1:8000) and start using MDID. 
 
