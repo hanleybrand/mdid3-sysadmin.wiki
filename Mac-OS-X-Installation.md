@@ -109,20 +109,6 @@ http://projects.skurfer.com/posts/2011/python_ldap_lion/
 
 ## ...and now for something completely dependent
 
-Finish off with this: 
+To install the rest of the libraries, do this command in the root of the MDID repo: 
 
-    # save as requirements.txt and then command line:
-    # pip install -r requirements.txt
-    python-dateutil==2.1
-    pyodbc==3.0.6
-    Django==1.2.7
-    # or help test 1.3.7
-    # Django==1.3.7 
-    django-extensions>=0.9
-    django-debug-toolbar==0.9.4
-    python-ldap==2.4.10
-    python-memcached==1.48 
-    PIL==1.1.7
-    flickrapi==1.4.2
-    reportlab==2.5
-    Werkzeug==0.8.3
+    pip install -r requirements.txt
