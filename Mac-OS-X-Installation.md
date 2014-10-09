@@ -1,5 +1,7 @@
 # Setting up a Mac for MDID3 Development 
 
+If you already have a mac set up for developing/hacking, you may wish to note that I'm recommending using ~/dev as a working directory for installing mdid3 into and skip to 
+
 ## Open a terminal
 
 Terminal can be found at /Applications/Utilities/[Terminal.app](http://guides.macrumors.com/Terminal)  If you knew that already and are rolling your eyes, skip to the next step. 
