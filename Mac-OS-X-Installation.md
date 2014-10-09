@@ -140,13 +140,24 @@ Couchbase install notes (dev box only, not good for production servers)
 
 ### MySQL
 
-At the risk of being rude/assumptive, I probably don't have to tell you how to do this. If I'm in error, accept my apologies and these links:
+It's probably best to install via home-brew
 
+    brew install mysql
+
+Then start the server like this:
+
+    mysql.server restart
+
+Stop it like this:
+
+    mysql.server stop
+
+#### MySQL info
+
+* [Install MySQL on Mac OSX using Homebrew](http://blog.joefallon.net/2013/10/install-mysql-on-mac-osx-using-homebrew/)
 * [Download mysql community edition](http://dev.mysql.com/downloads/mysql/)
 * [Installing MySQL on Mac OS X (official docs)](http://dev.mysql.com/doc/refman/5.7/en/macosx-installation.html)
 * http://www.djangoapp.com/blog/2011/07/25/django-installation-on-mac-os-x-lion/'
-
-You can install 
 
 ### RabbitMQ
 
