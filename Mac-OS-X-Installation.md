@@ -55,17 +55,19 @@ Mac OS X lacks a package manager like other posix operating systems, but luckily
 
 > **note:** the above url changed at least once during the writing of this guide, so if you get an error like `curl: (22) The requested URL returned error: 400 Bad Request` please check [the homepage of the homebrew project](http://brew.sh) for the correct url
 
-That might take a few minutes, but when it's done, try it out. You can install wget, a useful shell command by typing:
+That might take a few minutes, but when it's done, run `brew doctor` to ensure that everything is ok (`doctor` should return `Your system is ready to brew.`). 
+
+To try it out, install wget, a useful shell command by typing:
 
     brew install wget
 
-If you previously installed home-brew, it's a good idea to type:
+If you previously installed home-brew, it's a good idea to type the following three commands before continuing:
 
     brew update
     brew doctor
     brew upgrade
 
-You can also keep setting up MDID3...
+Or if you know what you're doing, you've probably skimmed to here so let's start setting up MDID3... (after the homebrew info)
  
 #### Homebrew info
 
