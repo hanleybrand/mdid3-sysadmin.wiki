@@ -51,7 +51,9 @@ which should "open a dialog for installation of the command line developer tools
 Mac OS X lacks a package manager like other posix operating systems, but luckily there's [homebrew](http://brew.sh). Anything installed by Homebrew will be symlikned to ```/usr/local```
 
     # install homebrew package manager
-    ruby -e "$(curl -fsSL https://raw.github.com/mxcl/homebrew/go)"
+    ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+
+> **note:** the above url changed at least once during the writing of this guide, so if you get an error like `curl: (22) The requested URL returned error: 400 Bad Request` please check [the homepage of the homebrew project](http://brew.sh) for the correct url
 
 That might take a few minutes, but when it's done, try it out. You can install wget, a useful shell command by typing:
 
@@ -65,6 +67,11 @@ If you previously installed home-brew, it's a good idea to type:
 
 You can also keep setting up MDID3...
  
+#### Homebrew info
+
+* [Homebrew homepage](http://brew.sh)
+* [Homebrew docs](https://github.com/Homebrew/homebrew/tree/master/share/doc/homebrew#readme)
+
 ## Git the hub
 
 [Git](http://en.wikipedia.org/wiki/Git_(software)) is a system for source code management.  MDID3 is distributed via [GitHub](http://en.wikipedia.org/wiki/GitHub), which is sort of like youtube for source code. In order to install MDID, you need to at least install git, but if you aren't comfortable with a command line you'll probably be better off using GitHub's app.
