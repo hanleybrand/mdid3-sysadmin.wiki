@@ -29,11 +29,16 @@ To get very far at all on a mac, you have to make sure the basic tools are insta
 
     xcode-select -p
 
-If you get a response back like `/Applications/Xcode.app/Contents/Developer` then you're good. But if you don't then you'll have to install it.  You should be able to use this command:
+If you get a response back like `/Applications/Xcode.app/Contents/Developer` then you're good. 
+
+But if you don't (e.g. `xcode-select: error: unable to get active developer directory...` )
+then you'll have to install it.  You should be able to use this command:
 
     xcode-select --install
 
 which should "open a dialog for installation of the command line developer tools" and allow you to install the developer tools you'll need to get MDID working. 
+
+![image showing the use of the terminal command `xcode-select --install`](http://i.imgur.com/b0CgLp9.png)
 
 #### Xcode info
 
