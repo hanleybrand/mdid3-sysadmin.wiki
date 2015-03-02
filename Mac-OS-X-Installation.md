@@ -23,6 +23,24 @@ Note: your home directory (/Users/_yourusername) is often referred to with the s
 
 Leave the terminal window open, we'll be coming back...
 
+## The first step of developing with Mac OS X
+
+To get very far at all on a mac, you have to make sure the basic tools are installed, but luckily that's as easy as installing Xcode. You can check if you have it already with the terminal command
+
+    xcode-select -p
+
+If you get a response back like `/Applications/Xcode.app/Contents/Developer` then you're good. But if you don't then you'll have to install it.  You should be able to use this command:
+
+    xcode-select --install
+
+which should "open a dialog for installation of the command line developer tools" and allow you to install the developer tools you'll need to get MDID working. 
+
+#### Xcode info
+
+* [How to Install Command Line Tools in OS X Mavericks (Without Xcode)](http://osxdaily.com/2014/02/12/install-command-line-tools-mac-os-x/)
+* [Building from the Command Line with Xcode FAQ](https://developer.apple.com/library/ios/technotes/tn2339/_index.html)
+
+
 ## Brewing
 
 Mac OS X lacks a package manager like other posix operating systems, but luckily there's [homebrew](http://brew.sh). Anything installed by Homebrew will be symlikned to ```/usr/local```
