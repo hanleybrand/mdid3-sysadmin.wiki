@@ -25,9 +25,7 @@ Leave the terminal window open, we'll be coming back...
 
 ## The first step of developing with Mac OS X
 
-To get very far at all on a mac, you have to make sure the basic tools are installed, but luckily that's as easy as installing Xcode. You can check if you have it already with the terminal command
-
-    xcode-select -p
+To get very far at all on a mac, you have to make sure the basic tools are installed, but luckily that's as easy as installing Xcode. You can check if you have it already with the terminal command `xcode-select -p`
 
 If you get a response back like `/Applications/Xcode.app/Contents/Developer` then you're good. 
 
