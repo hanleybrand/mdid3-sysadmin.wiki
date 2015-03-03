@@ -1,8 +1,9 @@
 # Setting up a Mac for MDID3 Development 
 
-If you already have a mac set up for developing/hacking (and you have homebrew, git, the github client, your own thoughts on how python should be installed, mysql or postgresql, an IDE and your own opinions) you may wish to note that I'm recommending using ~/dev as a working directory for installing mdid3 into and skip to [#get-the-mdid-3-repo](https://github.com/hanleybrand/mdid3-sysadmin/wiki/Mac-OS-X-Installation#get-the-mdid-3-repo)
-
 # Pre-Installation
+
+The pre-installation section targets users who may be unfamiliar with the terminal, homebrew, python environments, etc. If you already have a mac set up for developing/hacking (and you have homebrew, git, the github client, your own thoughts on how python should be installed, mysql or postgresql, an IDE and your own opinions) you may wish to note that I'm recommending using ~/dev as a working directory for installing mdid3 into and skip to [#get-the-mdid-3-repo](https://github.com/hanleybrand/mdid3-sysadmin/wiki/Mac-OS-X-Installation#get-the-mdid-3-repo)
+
 
 ## Open a terminal
 
