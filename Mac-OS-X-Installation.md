@@ -156,6 +156,14 @@ Ok, back to it... Make sure that you are not in a virtualenv by typing:
 
 # Installing MDID3
 
+If you're starting here and already have your development thing going, consider typing the following before continuing, just to make sure you're up to date and everything is good:
+
+    brew update
+    brew upgrade
+    brew doctor
+
+You may also wish to use `brew list` to see what's already installed
+
 ## Installing everything `pip` can't handle
 
 ### Memcached 
