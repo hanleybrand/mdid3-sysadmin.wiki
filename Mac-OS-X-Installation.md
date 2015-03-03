@@ -141,6 +141,11 @@ With many python projects, you're ready to go -- but MDID3 is particularly sophi
 
     deactivate
 
+#### python virtualenv info
+
+[virtualenv docs](https://virtualenv.pypa.io/en/latest/)
+[virtualenvwrapper docs](https://virtualenvwrapper.readthedocs.org/en/latest/index.html)
+
 ## (optional) Install an IDE or a text editor
 
 Why?  Because there's really no way around engaging with the source code of MDID3 when you are setting it up. Integrated Development Environments (IDEs) do things like display source code with special formatting to make it more understandable (many text editors also do this), and an IDE with Python/Django support will actually evaluate the code and offer (sometimes) helpful hints when things don't work. 
@@ -151,28 +156,32 @@ Why?  Because there's really no way around engaging with the source code of MDID
 * Lots of people like [Sublime](http://www.sublimetext.com)
 * [Other thoughts from someone else](http://freepythontips.wordpress.com/2014/10/09/best-python-ides/)
 
-Ok, back to it...
+Ok, back to it... Make sure that you are not in a virtualenv by typing:
 
-## Installing everything ```pip``` can't handle
+    deactivate
 
-### Memcached (Couchbase)
+## Installing everything `pip` can't handle
 
-Let's hit the easiest one first - install Couchbase Community
+### Memcached 
 
-1. Download Couchbase Community from http://www.couchbase.com/download
-1. Install it like a normal Mac app (it's a double-clickable .app that goes in /Applications)
-1. Double-click it to set it up. You can quit it when you're not working on mdid and just double click it again when you start working again. Refer to the [setup docs](http://www.couchbase.com/docs/couchbase-manual-2.0/couchbase-getting-started-setup.html) as needed
- 
-Couchbase install notes (dev box only, not good for production servers)
+    brew install memcached
 
-1. Write down the login/pass you set -- it's a pain to change/recover
-1. Make a new cluster 
-1. Don't install any sample buckets
-1. Create a new Default bucket with the following settings: 
-    1. Bucket Type: Memcached
-    1. Memory: I set it to 256mb (for local dev) and haven't had a problem. If you're going to load a large db you might want to do 1024mb. See [the official docs on ram sizing](http://www.couchbase.com/docs/couchbase-manual-2.0/couchbase-bestpractice-sizing-ram.html) for more info. 
-    1. Uncheck "Enable Replicas"
-    1. Flush you might as well enable, but I've never used it. 
+Post-install you will get instructions about configuring launchd to start memcached at login, and be told that you can "just run" `/usr/local/opt/memcached/bin/memcached` - but you should be able to just type 
+
+    memcached -h
+
+to see the help screen for memcached. We're going to almost forget about memcached now, all you need to know is you start it with -d (for daemon, i.e. "in the background") like
+
+    memcached -d
+
+and quit it inelegantly with the command
+
+    pkill memcached
+
+#### memcached info
+
+[memcached.org](http://memcached.org)
+[memcached cheat sheet](http://lzone.de/cheat-sheet/memcached)
 
 ### MySQL
 
