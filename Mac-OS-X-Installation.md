@@ -153,21 +153,6 @@ Why?  Because there's really no way around engaging with the source code of MDID
 
 Ok, back to it...
 
-### Get the MDID 3 Repo
-
-#### Either use the client
-
-1. Go to [the official repo](https://github.com/cit-jmu/rooibos) in a browser and click the [Clone in Desktop](github-mac://openRepo/https://github.com/cit-jmu/rooibos) link 
-
-1. Save the repo in the ```~/dev``` directory you made in the last step
-
-#### Or if you like the terminal
-
-    git clone https://github.com/cit-jmu/rooibos.git
-
-Ok, take a step back. 
-
-
 ## Installing everything ```pip``` can't handle
 
 ### Memcached (Couchbase)
@@ -256,6 +241,26 @@ Additional notes:
 Follow this guide - I'm pretty sure it's correct (only if you're going to need ldap support, of course)
 
 http://projects.skurfer.com/posts/2011/python_ldap_lion/
+
+
+## Q: ARE WE EVER GOING TO INSTALL MDID3?
+
+A: Yes. Right Now, in fact.
+
+### Get the MDID 3 Repo
+
+#### Either use the client
+
+1. Go to [the official repo](https://github.com/cit-jmu/rooibos) in a browser and click the [Clone in Desktop](github-mac://openRepo/https://github.com/cit-jmu/rooibos) link 
+
+1. Save the repo in the ```~/dev``` directory you made in the last step
+
+#### Or if you like the terminal
+
+    git clone https://github.com/cit-jmu/rooibos.git
+
+Ok, take a step back. 
+
 
 ## ...and now for something completely dependent
 
