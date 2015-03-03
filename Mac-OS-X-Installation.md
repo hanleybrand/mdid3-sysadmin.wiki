@@ -247,6 +247,14 @@ Stop/Quit rabbitmq
 
 * [Installing on Homebrew](https://www.rabbitmq.com/install-homebrew.html)
 
+## solr4
+
+Since support has been added for solr4 we might as well install that...
+
+    brew install solr
+
+> Don't start solr yet, all the config files are in the MDID3 repo which we haven't downloaded yet 
+
 ***
 
 ### Miscellaneous pesky installs that shouldn't be necessary, but... 
@@ -284,6 +292,13 @@ The image library MDID3 uses (Pil or more recently Pillow) is a bit problematic 
     deactivate      # if you've installed a virtualenv
     brew install Homebrew/python/pillow
 
+#### pyodbc prep
+
+Without these a required library will fail to install later. 
+
+    brew install freetds
+    brew install unixodbc
+    
 ***
 
 ## Git & the Github
@@ -328,15 +343,16 @@ Terminal:
 
 and copy/paste this text in
 
-        CREATE DATABASE rooibos CHARACTER SET utf8;
-         GRANT ALL PRIVILEGES ON rooibos.* TO rooibos@localhost
-           IDENTIFIED BY 'rooibos';
-         UPDATE mysql.user SET Select_priv='Y',Insert_priv='Y',
-           Update_priv='Y',Delete_priv='Y',Create_priv='Y',
-           Drop_priv='Y',Index_priv='Y',Alter_priv='Y'
-           WHERE Host='localhost' AND User='rooibos';
-         FLUSH PRIVILEGES;
-         \q
+```SQL
+CREATE DATABASE rooibos CHARACTER SET utf8;
+GRANT ALL PRIVILEGES ON rooibos.* TO rooibos@localhost IDENTIFIED BY 'rooibos';
+UPDATE mysql.user SET Select_priv='Y',Insert_priv='Y',
+    Update_priv='Y',Delete_priv='Y',Create_priv='Y',
+    Drop_priv='Y',Index_priv='Y',Alter_priv='Y'
+    WHERE Host='localhost' AND User='rooibos';
+FLUSH PRIVILEGES;
+\q
+```
 
 hit ctrl-o and hit enter to save, and then on the command line type:
 
