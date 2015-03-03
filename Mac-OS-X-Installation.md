@@ -244,8 +244,9 @@ Stop/Quit rabbitmq
 
 * [Installing on Homebrew](https://www.rabbitmq.com/install-homebrew.html)
 
+***
 
-### Miscellaneous pesky stuff
+### Miscellaneous pesky installs that shouldn't be necessary, but... 
 
 There are some things that don't work as well as everyone would like. 
 
@@ -275,14 +276,14 @@ http://projects.skurfer.com/posts/2011/python_ldap_lion/
 
 #### PIL/Pillow
 
-The image library MDID3 uses (Pil or more recently Pillow) is a bit problematic on the mac due to some inconsistencies with where jpeg-8d is installed, or something. But homebrew does it right (note: the following command installs without JPEG2000 support due to problems with openjpeg)
+The image library MDID3 uses (Pil or more recently Pillow) is a bit problematic on the mac due to some inconsistencies with where jpeg-8d is installed, or something. But homebrew does it right (note: the following command installs without JPEG2000 support due to problems with openjpeg) - deactivate first to make sure you're not in the `mdid3` virtualenv we created earlier. 
 
+    deactivate      # if you've installed a virtualenv
     brew install Homebrew/python/pillow
-
 
 ***
 
-## Git the hub
+## Git & the Github
 
 [Git](http://en.wikipedia.org/wiki/Git_(software)) is a system for source code management.  MDID3 is distributed via [GitHub](http://en.wikipedia.org/wiki/GitHub), which is sort of like youtube for source code. In order to install MDID, you need to at least install git, but if you aren't comfortable with a command line you'll probably be better off using GitHub's app.
 
@@ -312,6 +313,7 @@ Ok, now we're on the road to starting up.
 ## ...and now for something completely dependent
 
 To install the rest of the libraries, do this command in the root of the MDID repo: 
+
 
     pip install -r requirements.txt
 
