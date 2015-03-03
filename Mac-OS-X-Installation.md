@@ -102,6 +102,8 @@ So we've installed a better python for running MDID3, but we can do a little mor
 Then add an [environment variable](http://tldp.org/LDP/Bash-Beginners-Guide/html/sect_03_02.html) to allow the virtualenvwrapper to make things easy for you:    
 
     export WORKON_HOME=~/.virtualenvs
+    export PROJECT_HOME=$HOME/Dev
+    source /usr/local/bin/virtualenvwrapper.sh
     mkdir ~/.virtualenvs
     
 This command will append the WORKON_HOME to your profile so it still works next  time you login
@@ -265,11 +267,17 @@ Additional notes:
 
 * http://mysql-python.blogspot.com/2012/11/is-mysqldb-hard-to-install.html
 
-#### python-ldap (probably not necessary)
+#### python-ldap (probably not necessary unless you want to configure ldap locally)
 
 Follow this guide - I'm pretty sure it's correct (only if you're going to need ldap support, of course)
 
 http://projects.skurfer.com/posts/2011/python_ldap_lion/
+
+#### PIL/Pillow
+
+The image library MDID3 uses (Pil or more recently Pillow) is a bit problematic on the mac due to some inconsistencies with where jpeg-8d is installed, or something. But homebrew does it right (note: the following command installs without JPEG2000 support due to problems with openjpeg)
+
+    brew install Homebrew/python/pillow
 
 
 ***
@@ -296,10 +304,10 @@ A: Yes. Right Now, in fact.
 
 #### Or if you like the terminal
 
-    git clone https://github.com/cit-jmu/rooibos.git
+    cd ~/dev
+    git clone https://github.com/cit-jmu/rooibos.git mdid3
 
-Ok, take a step back. 
-
+Ok, now we're on the road to starting up. 
 
 ## ...and now for something completely dependent
 
