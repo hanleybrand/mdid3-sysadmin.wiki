@@ -191,7 +191,6 @@ and quit it inelegantly with the command
 
 ### MySQL
 
-
 It's probably best to install via home-brew
 
     brew install mysql
@@ -207,6 +206,10 @@ Stop it like this:
 Check on it with:
 
     mysql.server status
+
+> **IMPORTANT SECURITY NOTE** homebrew installs mysql with no root password, which is technically dangerous, and could possibly put your mac at risk. You should really run the `mysql_secure_installation` command and set the root password to whatever your password is at least (answer Y to all the other questions)
+
+    mysql_secure_installation
 
 #### MySQL info
 
@@ -314,7 +317,7 @@ Ok, now we're on the road to starting up.
 
 To install the rest of the libraries, do this command in the root of the MDID repo: 
 
-
+    workon mdid3      # if you installed virtualenvwrapper and created mdid3  as a v-env
     pip install -r requirements.txt
 
 ## Set up the database
@@ -337,7 +340,7 @@ and copy/paste this text in
 
 hit ctrl-o and hit enter to save, and then on the command line type:
 
-    mysql -u 'root' -p < mdid.sql
+    mysql -u 'root' < mdid.sql
 
 and since we're in the terminal, lets go for broke and start solr...
 
