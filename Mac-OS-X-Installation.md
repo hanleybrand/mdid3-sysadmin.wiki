@@ -2,6 +2,7 @@
 
 If you already have a mac set up for developing/hacking (and you have homebrew, git, the github client, your own thoughts on how python should be installed, mysql or postgresql, an IDE and your own opinions) you may wish to note that I'm recommending using ~/dev as a working directory for installing mdid3 into and skip to [#get-the-mdid-3-repo](https://github.com/hanleybrand/mdid3-sysadmin/wiki/Mac-OS-X-Installation#get-the-mdid-3-repo)
 
+
 ## Open a terminal
 
 Terminal can be found at /Applications/Utilities/[Terminal.app](http://guides.macrumors.com/Terminal)  
@@ -80,7 +81,9 @@ Or if you know what you're doing, you've probably skimmed to here so let's start
 
     1. Consider [doing this free tutorial](https://try.github.io/levels/1/challenges/1) to get a sense of what git is (optional) 
 
-## Getting python right
+## (optional) Getting python right
+
+> **Optional** but after I worked with MDID3 for a month or two on my mac I really wished I had not messed up the python distribution the mac ships with
 
 Unless you know better, just follow the [Hitchhiker's Guide To Installing Python on Mac OS X](http://docs.python-guide.org/en/latest/starting/install/osx.html)
 
@@ -95,35 +98,48 @@ Summary of the guide, all commands in [Terminal.app](http://guides.macrumors.com
     # again with the .bash_profile
     export PATH=/usr/local/share/python:$PATH
     
-    easy_install pip
+## (optional) Getting python even righter
+
+So we've installed a better python for running MDID3, but we can do a little more to give ourselves flexibility in the future by installing virtualenv & virtualenvwrapper - these will allow you to have as many separate python installations as you need, which is useful if you'd like to see what happens if you upgrade to newer version of python or django or anything else. 
+
     pip install virtualenv
-    
-    # this step is my idea, do what you want
+    pip install virtualenvwrapper
+
+Then add an [environment variable](http://tldp.org/LDP/Bash-Beginners-Guide/html/sect_03_02.html) to allow the virtualenvwrapper to make things easy for you:    
+
+    export WORKON_HOME=~/.virtualenvs
     mkdir ~/.virtualenvs
     
-    virtualenv --distribute ~/.virtualenvs/mdid3
+This command will append the WORKON_HOME to your profile so it still works next  time you login
 
-Make sure the following is in your ~/.bash_profile file (```nano ~/.bash_profile``` to edit):
+    echo 'export WORKON_HOME=~/.virtualenvs' >> ~/.bash_profile
+    echo 'export source /usr/local/bin/virtualenvwrapper.sh' >> ~/.bash_profile
+
+or edit your ~/.bash_profile file (```nano ~/.bash_profile``` to edit) manually:
 
     # brews before ...uh... the apple-distributed binaries
     export PATH=/usr/local/bin:$PATH
     # use custom python
     export PATH=/usr/local/share/python:$PATH
-    # this gives a short command that activates the venv for working on mdid3
-    alias m3py='source ~/.virtualenvs/mdid3/bin/activate'
 
-ctrl-x and the y to save and then back in the terminal type:
+    # virtualenv settings
+    export WORKON_HOME=~/.virtualenvs
+    # add commands and autocomplete
+    source /usr/local/bin/virtualenvwrapper.sh
 
-    source ~/.bash_profile
-    m3py
+Save the .bash_profile (if using nano it's `ctrl-x` to exit and then `y` for "yes, save") and then back in the terminal type:
 
-and your shell should be like this:
+    mkvirtualenv mdid3
 
-    (mdid3) [whatevr]$: 
+and after seeing the informational text of the virtualenv creation process, your shell prompt should be something like this:
 
-The leading bit in parentheseis tells you which python virtualenv is currently active. You can get out of that virtualenv by either typing ```deactivate``` or closing the terminal window. 
+    (mdid3)MDIDs-Mac:~ mdid$: 
 
-With many python projects, you're ready to go -- but MDID3 is particularly sophisticated, and like a sophisticated person it has sophisticated needs. So let's make sure those are done before we go full pythonic. 
+The leading bit in parentheses tells you which python virtualenv is currently active. You can get out of that virtualenv by either typing ```deactivate``` or closing the terminal window. 
+
+With many python projects, you're ready to go -- but MDID3 is particularly sophisticated, and like a sophisticated person it has sophisticated needs. Some of those needs (like the mysql connector, PIL, etc.) need to be installed with Homebrew **not in a virtualenv** so it's **very important** to issue this command now:
+
+    deactivate
 
 ## (optional) Install an IDE or a text editor
 
@@ -289,3 +305,6 @@ and since we're in the terminal, lets go for broke and start solr...
     python manage.py runserver
 
 If everything went correctly, you should be able to navigate to [http://127.0.0.1:8000](http://127.0.0.1:8000) and start using MDID. 
+
+
+### System notes 
