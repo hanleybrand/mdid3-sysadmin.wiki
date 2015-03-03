@@ -180,8 +180,8 @@ and quit it inelegantly with the command
 
 #### memcached info
 
-[memcached.org](http://memcached.org)
-[memcached cheat sheet](http://lzone.de/cheat-sheet/memcached)
+* [memcached.org](http://memcached.org)
+* [memcached cheat sheet](http://lzone.de/cheat-sheet/memcached)
 
 ### MySQL
 
@@ -198,6 +198,10 @@ Stop it like this:
 
     mysql.server stop
 
+Check on it with:
+
+    mysql.server status
+
 #### MySQL info
 
 * [Install MySQL on Mac OSX using Homebrew](http://blog.joefallon.net/2013/10/install-mysql-on-mac-osx-using-homebrew/)
@@ -209,19 +213,31 @@ Stop it like this:
 
 ### RabbitMQ
 
+RabbitMQ is the (new) way that MDID3 handles server-side jobs like data import. 
+
 In terminal:
 
-    brew update
     brew install rabbitmq
-    /usr/local/sbin/rabbitmq-server
+    echo 'export PATH=$PATH:/usr/local/sbin' >> ~/.bash_profile
 
-To add the command ```rabbitmq-server``` to your system, ```nano ~/.bash_profile``` and add the following line somewhere:
+> Alternatively to add the command ```rabbitmq-server``` manually to your system, ```nano ~/.bash_profile``` and add the line `PATH=$PATH:/usr/local/sbin` at the bottom
 
-```
-PATH=$PATH:/usr/local/sbin
-```
+Start rabbitmq-server (in the background)
 
-source: [Installing on Homebrew](https://www.rabbitmq.com/install-homebrew.html)
+    rabbitmq-server -detached
+
+Check that rabbitmq is running
+
+    rabbitmqctl status
+
+Stop/Quit rabbitmq
+
+    rabbitmqctl stop
+ 
+#### rabbitmq info
+
+* [Installing on Homebrew](https://www.rabbitmq.com/install-homebrew.html)
+
 
 ### Miscellaneous pesky stuff
 
@@ -237,7 +253,7 @@ Try this instead:
 
 You may have to add
 
-    export PATH=$PATH:/usr/local/mysql/bin
+    export PATH=$PATH:/usr/local/bin/mysql
 
 to your ~/.bash_profile
 
@@ -250,6 +266,9 @@ Additional notes:
 Follow this guide - I'm pretty sure it's correct (only if you're going to need ldap support, of course)
 
 http://projects.skurfer.com/posts/2011/python_ldap_lion/
+
+
+***
 
 
 ## Q: ARE WE EVER GOING TO INSTALL MDID3?
