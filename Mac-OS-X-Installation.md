@@ -46,7 +46,7 @@ which should "open a dialog for installation of the command line developer tools
 
 ## Brewing
 
-Mac OS X lacks a package manager like other posix operating systems, but luckily there's [homebrew](http://brew.sh). Anything installed by Homebrew will be symlikned to ```/usr/local```
+Mac OS X lacks a "standard" package manager like Ubuntu (apt-get) or Redhat/Centos (rpm/yum) operating systems, but luckily there's [homebrew](http://brew.sh). Anything installed by Homebrew will be symlikned to ```/usr/local```
 
     # install homebrew package manager
     ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
