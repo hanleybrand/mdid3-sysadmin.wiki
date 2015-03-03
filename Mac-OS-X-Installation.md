@@ -73,14 +73,6 @@ Or if you know what you're doing, you've probably skimmed to here so let's start
 * [Homebrew homepage](http://brew.sh)
 * [Homebrew docs](https://github.com/Homebrew/homebrew/tree/master/share/doc/homebrew#readme)
 
-## Git the hub
-
-[Git](http://en.wikipedia.org/wiki/Git_(software)) is a system for source code management.  MDID3 is distributed via [GitHub](http://en.wikipedia.org/wiki/GitHub), which is sort of like youtube for source code. In order to install MDID, you need to at least install git, but if you aren't comfortable with a command line you'll probably be better off using GitHub's app.
-
-1. Download [Github for Mac](https://mac.github.com) and install it
-
-    1. Consider [doing this free tutorial](https://try.github.io/levels/1/challenges/1) to get a sense of what git is (optional) 
-
 ## (optional) Getting python right
 
 > **Optional** but after I worked with MDID3 for a month or two on my mac I really wished I had not messed up the python distribution the mac ships with
@@ -270,6 +262,13 @@ http://projects.skurfer.com/posts/2011/python_ldap_lion/
 
 ***
 
+## Git the hub
+
+[Git](http://en.wikipedia.org/wiki/Git_(software)) is a system for source code management.  MDID3 is distributed via [GitHub](http://en.wikipedia.org/wiki/GitHub), which is sort of like youtube for source code. In order to install MDID, you need to at least install git, but if you aren't comfortable with a command line you'll probably be better off using GitHub's app.
+
+1. Download [Github for Mac](https://mac.github.com) and install it
+
+    1. Consider [doing this free tutorial](https://try.github.io/levels/1/challenges/1) to get a sense of what git is (optional) 
 
 ## Q: ARE WE EVER GOING TO INSTALL MDID3?
 
