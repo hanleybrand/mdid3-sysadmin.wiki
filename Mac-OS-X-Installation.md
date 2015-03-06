@@ -251,6 +251,10 @@ Stop/Quit rabbitmq
 
 Since support has been added for solr4 we might as well install that...
 
+First things first, you're going to need java 8, and when I ran through this documentation on a fresh install of Yosemite the JRE didn't include command line support, so download and install [JDK 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
+
+When that's installed, check that your terminal shell can see java with `java -version` and assuming that returns something like `java version "1.8.0_40"` we can install solr: 
+
     brew install solr
 
 > Don't start solr yet, all the config files are in the MDID3 repo which we haven't downloaded yet 
