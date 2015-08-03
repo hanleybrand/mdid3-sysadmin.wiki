@@ -189,6 +189,13 @@ and quit it inelegantly with the command
 * [memcached.org](http://memcached.org)
 * [memcached cheat sheet](http://lzone.de/cheat-sheet/memcached)
 
+#### [alternative memcached solution - not necessarily recommended]
+
+Download couchbase community edition and use the installer to install it. 
+[Couchbase Community Server 3.0.1](http://packages.couchbase.com/releases/3.0.1/couchbase-server-community_3.0.1-macos_x86_64.zip)
+
+Follow the instructions to set up as a memcached server (not couchbase). 
+
 ### MySQL
 
 It's probably best to install via home-brew
