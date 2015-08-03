@@ -256,6 +256,8 @@ Stop/Quit rabbitmq
 
 ## solr4
 
+#### note - incomplete section
+
 Since support has been added for solr4 we might as well install that...
 
 First things first, you're going to need java 8, and when I ran through this documentation on a fresh install of Yosemite the JRE didn't include command line support, so download and install [JDK 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
