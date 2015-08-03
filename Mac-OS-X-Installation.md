@@ -379,14 +379,40 @@ and since we're in the terminal, lets go for broke and start solr...
 ... then finish setting up the database
 
     cd ../rooibos 
+
+#### django <= 1.6
+
     python manage.py syncdb --noinput
+
+### django >= 1.7
+
+    pip install -f requirements.txt
+    ./manage.py collectstatic
+    ./manage.py migrate --fake-initial
+
+You may get a message that says 
+
+> Your models have changes that are not yet reflected in a migration, and so won't be applied.
+> Run 'manage.py makemigrations' to make new migrations, and then re-run 'manage.py migrate' to apply them.
+
+in this case, try:
+
+    ./manage.py makemigrations
+    ./manage.py migrate
+
+and then make the _cache_ table
+
     python manage.py createcachetable cache
+
 
 ... start the workers
 
     python manage.py runworkers --server &
 
+and then 
+
 ... start the mdid development server
+
 
     python manage.py runserver
 
@@ -394,3 +420,5 @@ If everything went correctly, you should be able to navigate to [http://127.0.0.
 
 
 ### System notes 
+
+tbd
