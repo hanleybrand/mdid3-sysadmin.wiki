@@ -114,7 +114,8 @@ Not super useful, so check the [dir](http://docs.python.org/library/functions.ht
 
     >>> dir(items[0])
 
-> ```
+```
+> 
 ['DoesNotExist', 'MultipleObjectsReturned', '__class__', '__delattr__', '__dict__', '__doc__', 
 '__eq__', '__format__', '__getattribute__', '__hash__', '__init__', '__metaclass__', '__module__', 
 '__ne__', '__new__', '__reduce__', '__reduce_ex__', '__repr__', '__setattr__', '__sizeof__', '__str__',  
@@ -126,7 +127,8 @@ Not super useful, so check the [dir](http://docs.python.org/library/functions.ht
 'delete', 'duplicate', 'full_clean', 'get_fieldvalues', 'hidden', 'id', 'media', 'objects', 'order',  
 'pk', 'prepare_database_save', 'presentation', 'presentation_id', 'record', 'record_id', 'save',  
 'save_base', 'serializable_value', 'title', 'title_from_fieldvalues', 'type', 'unique_error_message',  
-'validate_unique']```
+'validate_unique']
+```
 
 
 Blerg. 
@@ -142,7 +144,7 @@ That's a bit much, so to try to figure out what you actually want out of that, a
 ... 
 ```
 
-> ```
+``` 
 item.DoesNotExist :  <class 'rooibos.presentation.models.DoesNotExist'>
 item.MultipleObjectsReturned :  <class 'rooibos.presentation.models.MultipleObjectsReturned'>
 item.__class__ :  <class 'rooibos.presentation.models.PresentationItem'>
@@ -210,7 +212,8 @@ item.title :  2012-07-15_23.19.45
 item.title_from_fieldvalues :  <bound method PresentationItem.title_from_fieldvalues of <PresentationItem: PresentationItem object>>
 item.type :  
 item.unique_error_message :  <bound method PresentationItem.unique_error_message of <PresentationItem: PresentationItem object>>
-item.validate_unique :  <bound method PresentationItem.validate_unique of <PresentationItem: PresentationItem object>>```
+item.validate_unique :  <bound method PresentationItem.validate_unique of <PresentationItem: PresentationItem object>
+```
 
 
 So going through that mess we might decide we're interested in the id, order, record_id, title of each PresentationItem, so  we can get that list with a simple list 
@@ -220,7 +223,8 @@ So going through that mess we might decide we're interested in the id, order, re
 
 which outputs 
 
-> ```
+```
+> 
 6 0 25 2012-07-15_23.19.45
 1 1 5 2012-07-15_22.02.08
 2 2 9 2012-07-15_22.26.58
